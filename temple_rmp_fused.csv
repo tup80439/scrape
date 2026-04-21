@@ -1,0 +1,801 @@
+term_code,term_desc,course_id,course_title,crn,section,professor_name,rmp_teacher_id,rmp_department,professor_rating,professor_avg_difficulty,course_difficulty_from_ratings,course_rating_count,campus
+202636,2026 Fall,CIS0822,Technological Horizons: Information Technology in the 21st Century,31560,002,Christopher Biehl,VGVhY2hlci02MjE0Mjg=,Computer Science,4.2,2.7,3.2,15,Main
+202636,2026 Fall,CIS0822,Technological Horizons: Information Technology in the 21st Century,43609,003,Christopher Biehl,VGVhY2hlci02MjE0Mjg=,Computer Science,4.2,2.7,3.2,15,Main
+202636,2026 Fall,CIS0835,Cyberspace &amp; Society,55453,551,Maria Bruccoleri,VGVhY2hlci0zODQ2MTI=,Mathematics,4.3,2.9,,0,Rome
+202636,2026 Fall,CIS0835,Cyberspace &amp; Society,6028,701,A.J. Harnak,VGVhY2hlci0yMDU5Nzg3,Computer Science,4.5,3,,0,Main
+202636,2026 Fall,CIS0835,Cyberspace &amp; Society,52408,750,Hani Karam,VGVhY2hlci0yNjcyMzY2,Computer Science,2.3,3.8,3.5,4,Japan
+202636,2026 Fall,CIS0835,Cyberspace &amp; Society,59581,801,Heba ABBADI,VGVhY2hlci0xODk2MjUw,French,4,2.2,,0,Japan Kyoto
+202636,2026 Fall,CIS1001,Introduction to Academics in Computer Science,5313,001,Dominique Kliger,VGVhY2hlci00NzgyMTU=,Public Health,4.3,3.5,,0,Main
+202636,2026 Fall,CIS1001,Introduction to Academics in Computer Science,58968,750,Heba ABBADI,VGVhY2hlci0xODk2MjUw,French,4,2.2,,0,Japan
+202636,2026 Fall,CIS1001,Introduction to Academics in Computer Science,56574,801,James Howes IV,VGVhY2hlci0zMTE4NTAz,Computer & Information Systems,0,0,,0,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1001,Introduction to Academics in Computer Science,58628,802,Congqin Chen,VGVhY2hlci0xMDc0MTY5,Mathematics,4.2,3.1,,0,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,26360,002,Andrew B. Rosen,VGVhY2hlci0yMTczNDcy,Computer Science,4.5,2.6,2.5,50,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,26360,002,Negar Mohammadi Koushki,,,,,,0,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,28567,004,Andrew B. Rosen,VGVhY2hlci0yMTczNDcy,Computer Science,4.5,2.6,2.5,50,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,28567,004,Farnoush  Nilizadeh,,,,,,0,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,46894,006,Andrew B. Rosen,VGVhY2hlci0yMTczNDcy,Computer Science,4.5,2.6,2.5,50,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,46894,006,Yihan Zhang,VGVhY2hlci0yMDkwNjQ3,Engineering,2.8,3.5,,0,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,42778,007,Andrew B. Rosen,VGVhY2hlci0yMTczNDcy,Computer Science,4.5,2.6,2.5,50,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,52438,801,Vasileios Tserolas,VGVhY2hlci0yNzExMTc4,Computer Science,2.9,3.1,3.214,14,s Tokyo Hillside Center
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,55354,802,Vasileios Tserolas,VGVhY2hlci0yNzExMTc4,Computer Science,2.9,3.1,3.214,14,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,57477,803,Indra Priyadarsini,,,,,,0,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,58681,804,Kwanjira Kaewfak,,,,,,0,Japan Kyoto
+202636,2026 Fall,CIS1057,Computer Programming in C,52434,770,Hani Karam,VGVhY2hlci0yNjcyMzY2,Computer Science,2.3,3.8,3.818,11,Japan
+202636,2026 Fall,CIS1057,Computer Programming in C,57478,801,James Howes IV,VGVhY2hlci0zMTE4NTAz,Computer & Information Systems,0,0,,0,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1057,Computer Programming in C,58627,802,Kosuke Imamura,,,,,,0,Japan Kyoto
+202636,2026 Fall,CIS1057,Computer Programming in C,58673,803,James Howes IV,VGVhY2hlci0zMTE4NTAz,Computer & Information Systems,0,0,,0,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1068,Program Design and Abstraction,7274,001,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,2.796,54,Main
+202636,2026 Fall,CIS1068,Program Design and Abstraction,7274,001,Hirsa Kia,VGVhY2hlci0xMTM3NzM4,Engineering,2.7,3.5,,0,Main
+202636,2026 Fall,CIS1068,Program Design and Abstraction,16395,002,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,2.796,54,Main
+202636,2026 Fall,CIS1068,Program Design and Abstraction,16395,002,Yang Zhao,VGVhY2hlci00OTQ4Nzg=,Sociology,4.5,2.7,,0,Main
+202636,2026 Fall,CIS1068,Program Design and Abstraction,43628,003,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,2.796,54,Main
+202636,2026 Fall,CIS1068,Program Design and Abstraction,43628,003,Zijie Tang,VGVhY2hlci0xOTE2MzI3,Physics,3.6,2.8,,0,Main
+202636,2026 Fall,CIS1068,Program Design and Abstraction,52435,770,Hani Karam,VGVhY2hlci0yNjcyMzY2,Computer Science,2.3,3.8,,0,Japan
+202636,2026 Fall,CIS1068,Program Design and Abstraction,53782,771,Hani Karam,VGVhY2hlci0yNjcyMzY2,Computer Science,2.3,3.8,,0,Japan
+202636,2026 Fall,CIS1068,Program Design and Abstraction,59575,802,Kwanjira Kaewfak,,,,,,0,Japan Kyoto
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,43632,002,Alex Pang,VGVhY2hlci0yODc0Nzk4,Computer & Information Sciences,5,2.5,2.0,4,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,43841,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,3.958,24,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,21412,004,Sheri Stahler,VGVhY2hlci0yNjU2MzUy,Computer & Information Sciences,4.9,2.5,2.519,27,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,21412,004,Parsa Esmaeilkhani,,,,,,0,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,28334,005,Edward T. Crotty,VGVhY2hlci0xNTE2NDc4,Computer & Information Sciences,2.3,3.5,3.265,34,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,28334,005,Mathew Kuruvilla,VGVhY2hlci0yNTAyODE4,Accounting,4.3,3,,0,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,29886,006,Sheri Stahler,VGVhY2hlci0yNjU2MzUy,Computer & Information Sciences,4.9,2.5,2.519,27,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,29886,006,Mathew Kuruvilla,VGVhY2hlci0yNTAyODE4,Accounting,4.3,3,,0,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,52440,801,Vasileios Tserolas,VGVhY2hlci0yNzExMTc4,Computer Science,2.9,3.1,,0,Japan
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,55355,802,Vasileios Tserolas,VGVhY2hlci0yNzExMTc4,Computer Science,2.9,3.1,,0,Japan
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,57479,803,Mau Hernandes,,,,,,0,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,59576,804,Kwanjira Kaewfak,,,,,,0,Japan Kyoto
+202636,2026 Fall,CIS2033,Computational Probability and Statistics,43638,001,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,3.771,35,Main
+202636,2026 Fall,CIS2033,Computational Probability and Statistics,43639,002,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,3.771,35,Main
+202636,2026 Fall,CIS2033,Computational Probability and Statistics,43640,003,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,5.0,12,Main
+202636,2026 Fall,CIS2033,Computational Probability and Statistics,43641,004,Emily Thyrum,VGVhY2hlci0yOTQzMTQx,Computer Science,4.8,1.5,,0,Main
+202636,2026 Fall,CIS2033,Computational Probability and Statistics,52442,801,Johannes Middeke,VGVhY2hlci0zMTMxMjQ4,Computer Science,1,5,,0,Japan
+202636,2026 Fall,CIS2033,Computational Probability and Statistics,57270,802,Joao Fonseca,VGVhY2hlci0zMDM1NzI5,Mathematics,5,2,,0,Japan
+202636,2026 Fall,CIS2082,Independent Research I,24629,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,24630,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,38362,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,38363,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,38365,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41151,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41152,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41153,009,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41154,010,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41155,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41156,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41157,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41158,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41159,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41160,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41161,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41162,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41163,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,48990,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,49020,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,49021,022,Justin Y. Shi,VGVhY2hlci0xODAwOTI3,Philosophy,4.2,2.1,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,49022,023,Dominic Letarte,VGVhY2hlci0yNDg3Njg0,Computer & Information Sciences,4.6,2,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,49023,024,Edward T. Crotty,VGVhY2hlci0xNTE2NDc4,Computer & Information Sciences,2.3,3.5,,0,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,4550,001,Ola Ajaj,VGVhY2hlci0xODgzOTc3,Computer Science,4,2.9,3.5,58,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,4550,001,Qi Chen,VGVhY2hlci0yNDQyMTI2,Communication,5,2,,0,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,41342,002,Ola Ajaj,VGVhY2hlci0xODgzOTc3,Computer Science,4,2.9,3.5,58,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,41342,002,Qi Chen,VGVhY2hlci0yNDQyMTI2,Communication,5,2,,0,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,23416,003,Ola Ajaj,VGVhY2hlci0xODgzOTc3,Computer Science,4,2.9,3.5,58,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,23416,003,Nasif Fahmid Prangon,,,,,,0,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,54330,701,Justin Y. Shi,VGVhY2hlci0xODAwOTI3,Philosophy,4.2,2.1,,0,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,54330,701,Bo Jiang,VGVhY2hlci0yMDU3MDIz,Finance,4.8,2.2,,0,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,55356,801,Farid Nakhle,VGVhY2hlci0zMDEwNDMx,Computer Science,5,2.8,3.0,1,Japan
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,57480,802,Farid Nakhle,VGVhY2hlci0zMDEwNDMx,Computer Science,5,2.8,3.0,1,Japan
+202636,2026 Fall,CIS2109,Database Management Systems,4787,001,Nancy Polychronopoulou,VGVhY2hlci0yNjg0MjUz,Computer Science,2.1,3.2,4.167,18,Main
+202636,2026 Fall,CIS2109,Database Management Systems,4787,001,Faegheh Seifhashemi,,,,,,0,Main
+202636,2026 Fall,CIS2109,Database Management Systems,4788,002,Nancy Polychronopoulou,VGVhY2hlci0yNjg0MjUz,Computer Science,2.1,3.2,4.167,18,Main
+202636,2026 Fall,CIS2109,Database Management Systems,4788,002,Faegheh Seifhashemi,,,,,,0,Main
+202636,2026 Fall,CIS2166,Mathematical Concepts in Computing II,21368,001,Emily Thyrum,VGVhY2hlci0yOTQzMTQx,Computer Science,4.8,1.5,1.429,7,Main
+202636,2026 Fall,CIS2166,Mathematical Concepts in Computing II,21368,001,Sanobar Rustamova,,,,,,0,Main
+202636,2026 Fall,CIS2166,Mathematical Concepts in Computing II,31502,002,Emily Thyrum,VGVhY2hlci0yOTQzMTQx,Computer Science,4.8,1.5,1.429,7,Main
+202636,2026 Fall,CIS2166,Mathematical Concepts in Computing II,31502,002,Sanobar Rustamova,,,,,,0,Main
+202636,2026 Fall,CIS2166,Mathematical Concepts in Computing II,59563,004,David Dobor,VGVhY2hlci0yMjA2OTk2,Computer Science,3.3,3.4,3.378,37,Main
+202636,2026 Fall,CIS2166,Mathematical Concepts in Computing II,52439,801,Joao Fonseca,VGVhY2hlci0zMDM1NzI5,Mathematics,5,2,2.0,2,Japan
+202636,2026 Fall,CIS2168,Data Structures,16416,003,Cindy Li,VGVhY2hlci0yNjg1MTYy,Computer & Information Systems,3.8,2.5,2.579,19,Main
+202636,2026 Fall,CIS2168,Data Structures,16416,003,Abdulrahman Alharbi,,,,,,0,Main
+202636,2026 Fall,CIS2168,Data Structures,21440,004,Cindy Li,VGVhY2hlci0yNjg1MTYy,Computer & Information Systems,3.8,2.5,2.579,19,Main
+202636,2026 Fall,CIS2168,Data Structures,21440,004,Iman Qaiser,,,,,,0,Main
+202636,2026 Fall,CIS2168,Data Structures,29893,005,David Dobor,VGVhY2hlci0yMjA2OTk2,Computer Science,3.3,3.4,3.889,9,Main
+202636,2026 Fall,CIS2168,Data Structures,29893,005,Iman Qaiser,,,,,,0,Main
+202636,2026 Fall,CIS2168,Data Structures,31819,006,David Dobor,VGVhY2hlci0yMjA2OTk2,Computer Science,3.3,3.4,3.889,9,Main
+202636,2026 Fall,CIS2168,Data Structures,31819,006,Daniel Saranovic,VGVhY2hlci0yODQxMDY1,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS2168,Data Structures,59612,008,Christopher M. Pascucci,VGVhY2hlci05OTUwNDI=,Computer Science,3.5,3.7,,0,Main
+202636,2026 Fall,CIS2168,Data Structures,33356,701,Nan Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS2168,Data Structures,33356,701,Daniel Yee,VGVhY2hlci0yNjY4MDkx,Computer & Information Sciences,4.8,2.8,2.8,5,Main
+202636,2026 Fall,CIS2229,"Architecture, Operating Systems and Networking",19178,001,Claudia Pine-Simon,VGVhY2hlci0zNjcyMjM=,Computer Science,3.6,2.7,2.875,24,Main
+202636,2026 Fall,CIS2229,"Architecture, Operating Systems and Networking",25500,002,Claudia Pine-Simon,VGVhY2hlci0zNjcyMjM=,Computer Science,3.6,2.7,2.875,24,Main
+202636,2026 Fall,CIS3100,Special Topics in CIS,57374,001,Carl Williams,VGVhY2hlci0yNzA1NTA2,Computer & Information Sciences,3.7,2.4,,0,Main
+202636,2026 Fall,CIS3100,Special Topics in CIS,60044,002,Carl Williams,VGVhY2hlci0yNzA1NTA2,Computer & Information Sciences,3.7,2.4,,0,Main
+202636,2026 Fall,CIS3100,Special Topics in CIS,57268,770,Hani Karam,VGVhY2hlci0yNjcyMzY2,Computer Science,2.3,3.8,,0,Japan
+202636,2026 Fall,CIS3203,Introduction to Artificial Intelligence,59564,001,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS3203,Introduction to Artificial Intelligence,58966,801,,,,,,,0,Japan
+202636,2026 Fall,CIS3207,Introduction to Systems Programming and Operating Systems,4308,001,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS3207,Introduction to Systems Programming and Operating Systems,24856,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS3207,Introduction to Systems Programming and Operating Systems,29894,003,Tamer Aldwairi,VGVhY2hlci0yNjE5Mzky,Computer & Information Sciences,5,2.9,3.0,13,Main
+202636,2026 Fall,CIS3207,Introduction to Systems Programming and Operating Systems,38749,004,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS3207,Introduction to Systems Programming and Operating Systems,52443,801,Farid Nakhle,VGVhY2hlci0zMDEwNDMx,Computer Science,5,2.8,2.667,3,Japan
+202636,2026 Fall,CIS3211,"Automata, Computability, and Languages",57373,001,Anthony Hughes,VGVhY2hlci04MDE4MzA=,Computer Science,2.7,3,,0,Main
+202636,2026 Fall,CIS3217,Computer Architecture,55068,001,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS3223,Data Structures and Algorithms,23956,001,Anthony Hughes,VGVhY2hlci04MDE4MzA=,Computer Science,2.7,3,3.5,20,Main
+202636,2026 Fall,CIS3223,Data Structures and Algorithms,23956,001,Faezeh Rajabi Kouchi,,,,,,0,Main
+202636,2026 Fall,CIS3223,Data Structures and Algorithms,57269,801,Johannes Middeke,VGVhY2hlci0zMTMxMjQ4,Computer Science,1,5,5.0,2,Japan
+202636,2026 Fall,CIS3281,Cooperative Education Experience in Information Science &amp; Technology,1417,001,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS3296,Software Design,39558,001,Shuvra Chakraborty,VGVhY2hlci0yOTM1NjU3,Computer & Information Systems,4,3,,0,Main
+202636,2026 Fall,CIS3296,Software Design,39561,003,Abhudaya Shrivastava,,,,,,0,Main
+202636,2026 Fall,CIS3296,Software Design,39561,003,Mounika R. Hospet,VGVhY2hlci0zMDMzMDQz,Computer Science,5,2.5,3.0,1,Main
+202636,2026 Fall,CIS3296,Software Design,42614,004,Abhudaya Shrivastava,,,,,,0,Main
+202636,2026 Fall,CIS3296,Software Design,42614,004,Mounika R. Hospet,VGVhY2hlci0zMDMzMDQz,Computer Science,5,2.5,3.0,1,Main
+202636,2026 Fall,CIS3296,Software Design,56178,005,Ian T. Applebaum,VGVhY2hlci0yODQwOTY4,Computer Science,4.1,2.5,2.75,4,Main
+202636,2026 Fall,CIS3296,Software Design,56178,005,Mohammad Siahkamari,VGVhY2hlci0xMTM3NzM4,Engineering,2.7,3.5,,0,Main
+202636,2026 Fall,CIS3296,Software Design,59573,006,Mounika R. Hospet,VGVhY2hlci0zMDMzMDQz,Computer Science,5,2.5,3.0,1,Main
+202636,2026 Fall,CIS3296,Software Design,56604,801,,,,,,,0,Japan
+202636,2026 Fall,CIS3296,Software Design,58971,802,,,,,,,0,Japan
+202636,2026 Fall,CIS3308,Web Application Programming,38750,001,Sally Kyvernitis,VGVhY2hlci0xMDc0MjQw,Computer Science,3.3,3.1,3.875,8,Main
+202636,2026 Fall,CIS3309,Component-Based Software Design,9465,001,Christopher M. Pascucci,VGVhY2hlci05OTUwNDI=,Computer Science,3.5,3.7,4.154,13,Main
+202636,2026 Fall,CIS3309,Component-Based Software Design,9465,001,Youyuan Liu,VGVhY2hlci0yOTU4MTEy,Computer & Information Systems,5,1.7,,0,Main
+202636,2026 Fall,CIS3329,Network Architectures,19198,001,Claudia Pine-Simon,VGVhY2hlci0zNjcyMjM=,Computer Science,3.6,2.7,2.667,3,Main
+202636,2026 Fall,CIS3342,Server-Side Web Application Development,21452,001,Christopher M. Pascucci,VGVhY2hlci05OTUwNDI=,Computer Science,3.5,3.7,4.259,27,Main
+202636,2026 Fall,CIS3342,Server-Side Web Application Development,21452,001,Pramita Pandit,,,,,,0,Main
+202636,2026 Fall,CIS3344,Client-Side Scripting for the Web,30072,001,Sally Kyvernitis,VGVhY2hlci0xMDc0MjQw,Computer Science,3.3,3.1,3.176,17,Main
+202636,2026 Fall,CIS3381,Cooperative Education Experience in Computer Science,6011,001,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS3381,Cooperative Education Experience in Computer Science,54499,801,Hani Karam,VGVhY2hlci0yNjcyMzY2,Computer Science,2.3,3.8,,0,Japan
+202636,2026 Fall,CIS3441,Software Security,57372,001,Derek Fisher,VGVhY2hlci0yNjM0NDEw,Computer & Information Sciences,4.5,1.2,1.0,4,Main
+202636,2026 Fall,CIS3441,Software Security,46910,701,Derek Fisher,VGVhY2hlci0yNjM0NDEw,Computer & Information Sciences,4.5,1.2,1.0,4,Main
+202636,2026 Fall,CIS3515,Introduction to Mobile Application Development,27114,001,Karl Morris,VGVhY2hlci0xOTIyNzQ0,Computer Science,3.6,3.3,3.611,18,Main
+202636,2026 Fall,CIS3515,Introduction to Mobile Application Development,27114,001,Yi Qu,VGVhY2hlci0yMTQwMDky,Accounting,4.2,3.1,,0,Main
+202636,2026 Fall,CIS3515,Introduction to Mobile Application Development,27990,002,Karl Morris,VGVhY2hlci0xOTIyNzQ0,Computer Science,3.6,3.3,3.611,18,Main
+202636,2026 Fall,CIS3515,Introduction to Mobile Application Development,27990,002,Yi Qu,VGVhY2hlci0yMTQwMDky,Accounting,4.2,3.1,,0,Main
+202636,2026 Fall,CIS3603,User Experience Design,30086,001,Kyle Romain,VGVhY2hlci0yODMyNzMx,Computer & Information Sciences,3.1,2.3,2.25,8,Main
+202636,2026 Fall,CIS3603,User Experience Design,48648,002,Ryan Burke,VGVhY2hlci0yNjUxODg1,Computer & Information Sciences,4.5,3.5,,0,Main
+202636,2026 Fall,CIS3603,User Experience Design,44099,003,Kyle Romain,VGVhY2hlci0yODMyNzMx,Computer & Information Sciences,3.1,2.3,2.25,8,Main
+202636,2026 Fall,CIS3605,Introduction to Digital Forensics,27105,701,Shuvra Chakraborty,VGVhY2hlci0yOTM1NjU3,Computer & Information Systems,4,3,,0,Main
+202636,2026 Fall,CIS3605,Introduction to Digital Forensics,39753,702,Shuvra Chakraborty,VGVhY2hlci0yOTM1NjU3,Computer & Information Systems,4,3,,0,Main
+202636,2026 Fall,CIS3605,Introduction to Digital Forensics,59546,801,Farid Nakhle,VGVhY2hlci0zMDEwNDMx,Computer Science,5,2.8,,0,Japan
+202636,2026 Fall,CIS3755,Introduction to Information Visualization,59824,002,Ke Fan,VGVhY2hlci0xODk3ODM3,Law,4.7,3.1,,0,Main
+202636,2026 Fall,CIS3775,Information Technology Project Management,41212,001,Christopher R. Kane,VGVhY2hlci05OTUwNDI=,Computer Science,3.5,3.7,,0,Main
+202636,2026 Fall,CIS3775,Information Technology Project Management,41212,001,Robert Spielberger,VGVhY2hlci0yMDU2NTkz,Information Systems,4.2,2.4,,0,Main
+202636,2026 Fall,CIS4105,Information Technology Process Management,24026,001,Vana Khurana,VGVhY2hlci0yNTM3MDE5,Computer Science,1.4,2.6,3.333,3,Main
+202636,2026 Fall,CIS4105,Information Technology Process Management,24026,001,Weiyi Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,1413,001,Justin Y. Shi,VGVhY2hlci0xODAwOTI3,Philosophy,4.2,2.1,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,2110,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,2292,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,2294,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,2295,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42543,006,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42544,007,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42545,008,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42546,009,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42547,010,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42548,011,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42549,012,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42550,013,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42551,014,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42553,015,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42554,016,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42555,017,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42556,018,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42557,019,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42558,020,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42559,021,Alex Pang,VGVhY2hlci0yODc0Nzk4,Computer & Information Sciences,5,2.5,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42560,022,Dominic Letarte,VGVhY2hlci0yNDg3Njg0,Computer & Information Sciences,4.6,2,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42561,023,Karl Morris,VGVhY2hlci0xOTIyNzQ0,Computer Science,3.6,3.3,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42562,024,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,49353,025,Christopher M. Pascucci,VGVhY2hlci05OTUwNDI=,Computer Science,3.5,3.7,,0,Main
+202636,2026 Fall,CIS4296,Information Systems Analysis and Design,4434,001,Jeet Shah,VGVhY2hlci0yMTcwOTA3,Neuroscience,4.9,3.4,,0,Main
+202636,2026 Fall,CIS4296,Information Systems Analysis and Design,33200,002,Tejas B. Patel,VGVhY2hlci0xNzQ0MDg3,Chemistry,4.8,2,,0,Main
+202636,2026 Fall,CIS4330,Current Topics in Information Science &amp; Technology,38762,001,Carl Williams,VGVhY2hlci0yNzA1NTA2,Computer & Information Sciences,3.7,2.4,2.2,5,Main
+202636,2026 Fall,CIS4330,Current Topics in Information Science &amp; Technology,43732,002,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS4330,Current Topics in Information Science &amp; Technology,56546,702,Ayodele K. Duyile,VGVhY2hlci0zMTQ3ODg2,Psychology,1.8,3,,0,Main
+202636,2026 Fall,CIS4331,Principles of Database Systems,55377,001,Cindy Li,VGVhY2hlci0yNjg1MTYy,Computer & Information Systems,3.8,2.5,,0,Main
+202636,2026 Fall,CIS4331,Principles of Database Systems,55377,001,Mohammad Siahkamari,VGVhY2hlci0xMTM3NzM4,Engineering,2.7,3.5,,0,Main
+202636,2026 Fall,CIS4345,Introduction to Cloud Computing,55119,701,Sonny J. Chang,VGVhY2hlci04NTM5OTk=,Psychology,2.4,3.3,,0,Main
+202636,2026 Fall,CIS4360,Seminar on Topics in Computer Science,38764,001,Carl Williams,VGVhY2hlci0yNzA1NTA2,Computer & Information Sciences,3.7,2.4,2.75,4,Main
+202636,2026 Fall,CIS4360,Seminar on Topics in Computer Science,41973,002,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS4378,Computer and Network Security,57375,001,Sanchari Biswas,VGVhY2hlci0yODE3MzU5,Computer & Information Systems,0,0,,0,Main
+202636,2026 Fall,CIS4378,Computer and Network Security,57375,001,Zijie Tang,VGVhY2hlci0xOTE2MzI3,Physics,3.6,2.8,,0,Main
+202636,2026 Fall,CIS4396,Information Systems Implementation,19282,001,Sheila Bishop,VGVhY2hlci0zNjgxODc=,English,3.2,3.1,,0,Main
+202636,2026 Fall,CIS4396,Information Systems Implementation,19282,001,Robert J. Zahorchak,VGVhY2hlci04MDE4MzQ=,Computer Science,3.7,3.4,,0,Main
+202636,2026 Fall,CIS4397,Independent Research in Computer Science,8702,001,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,,0,Main
+202636,2026 Fall,CIS4397,Independent Research in Computer Science,46534,002,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,,0,Main
+202636,2026 Fall,CIS4397,Independent Research in Computer Science,46535,003,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,,0,Main
+202636,2026 Fall,CIS4397,Independent Research in Computer Science,46536,004,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,,0,Main
+202636,2026 Fall,CIS4397,Independent Research in Computer Science,46640,005,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,,0,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,8650,001,Kyle D. Lee,VGVhY2hlci0xNTYyNTAz,English,4.1,1.6,,0,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,8650,001,Ian T. Applebaum,VGVhY2hlci0yODQwOTY4,Computer Science,4.1,2.5,2.417,12,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,30079,002,Ian T. Applebaum,VGVhY2hlci0yODQwOTY4,Computer Science,4.1,2.5,2.417,12,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,30079,002,Thanh P. Nguyen,VGVhY2hlci0zMDQyMTIx,Computer Science,5,1.4,,0,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,43736,004,Tamer Aldwairi,VGVhY2hlci0yNjE5Mzky,Computer & Information Sciences,5,2.9,2.0,1,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,43736,004,Bowen Xu,VGVhY2hlci0xMjMzMTQ5,STOC,3.8,2.5,,0,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,50462,005,Tamer Aldwairi,VGVhY2hlci0yNjE5Mzky,Computer & Information Sciences,5,2.9,2.0,1,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,50462,005,Tangrui Li,VGVhY2hlci0yMjA0NzE4,Finance,1.7,3.9,,0,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,57482,801,Amit Khare,,,,,,0,Japan
+202636,2026 Fall,CIS4398,Projects in Computer Science,59547,802,Amit Khare,,,,,,0,Japan
+202636,2026 Fall,CIS4419,Securing the Internet of Things,50468,001,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS4517,Data-Intensive and Cloud Computing,54100,001,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,5.0,1,Main
+202636,2026 Fall,CIS4517,Data-Intensive and Cloud Computing,54100,001,Bowen Xu,VGVhY2hlci0xMjMzMTQ5,STOC,3.8,2.5,,0,Main
+202636,2026 Fall,CIS4526,Foundations of Machine Learning,31752,001,Zhuoan Zhou,VGVhY2hlci0yNDYyNjcw,Earth amp Environmental Sciences,0,0,,0,Main
+202636,2026 Fall,CIS4526,Foundations of Machine Learning,31752,001,Alex Pang,VGVhY2hlci0yODc0Nzk4,Computer & Information Sciences,5,2.5,2.667,6,Main
+202636,2026 Fall,CIS4526,Foundations of Machine Learning,57483,801,Mau Hernandes,,,,,,0,Japan
+202636,2026 Fall,CIS4626,Introduction to Deep Learning and Large Language Models,59569,001,Alex Pang,VGVhY2hlci0yODc0Nzk4,Computer & Information Sciences,5,2.5,,0,Main
+202636,2026 Fall,CIS4696,Ethical Hacking and Intrusion Forensics,58761,001,Sonny J. Chang,VGVhY2hlci04NTM5OTk=,Psychology,2.4,3.3,,0,Main
+202636,2026 Fall,CIS4696,Ethical Hacking and Intrusion Forensics,58762,002,Derek Fisher,VGVhY2hlci0yNjM0NDEw,Computer & Information Sciences,4.5,1.2,,0,Main
+202636,2026 Fall,CIS5002,Database Design &amp; Programming,41457,701,Nancy Polychronopoulou,VGVhY2hlci0yNjg0MjUz,Computer Science,2.1,3.2,,0,Main
+202636,2026 Fall,CIS5002,Database Design &amp; Programming,41457,701,Shelly Gupta,VGVhY2hlci0yNzk2NTcz,Marketing & Supply Chain Mgmt.,0,0,,0,Main
+202636,2026 Fall,CIS5011,Programming and Data Structure,22396,001,Anthony Hughes,VGVhY2hlci04MDE4MzA=,Computer Science,2.7,3,,0,Main
+202636,2026 Fall,CIS5012,System Software and Operating Systems,58760,001,Tamer Aldwairi,VGVhY2hlci0yNjE5Mzky,Computer & Information Sciences,5,2.9,,0,Main
+202636,2026 Fall,CIS5015,Scripting for Sciences and Business,44294,001,Justin Y. Shi,VGVhY2hlci0xODAwOTI3,Philosophy,4.2,2.1,,0,Main
+202636,2026 Fall,CIS5016,Data Structures and Objects,41222,701,Andrew B. Rosen,VGVhY2hlci0yMTczNDcy,Computer Science,4.5,2.6,,0,Main
+202636,2026 Fall,CIS5105,IT Process Management,9474,001,Vana Khurana,VGVhY2hlci0yNTM3MDE5,Computer Science,1.4,2.6,,0,Main
+202636,2026 Fall,CIS5221,Introduction to Mobile Application Development,55379,701,Karl Morris,VGVhY2hlci0xOTIyNzQ0,Computer Science,3.6,3.3,,0,Main
+202636,2026 Fall,CIS5304,Network Technologies,53422,701,Sanchari Biswas,VGVhY2hlci0yODE3MzU5,Computer & Information Systems,0,0,,0,Main
+202636,2026 Fall,CIS5307,Software Security,59557,001,Derek Fisher,VGVhY2hlci0yNjM0NDEw,Computer & Information Sciences,4.5,1.2,,0,Main
+202636,2026 Fall,CIS5307,Software Security,59558,701,Derek Fisher,VGVhY2hlci0yNjM0NDEw,Computer & Information Sciences,4.5,1.2,,0,Main
+202636,2026 Fall,CIS5405,Introduction to Digital Forensics,46952,701,Shuvra Chakraborty,VGVhY2hlci0yOTM1NjU3,Computer & Information Systems,4,3,,0,Main
+202636,2026 Fall,CIS5413,Introduction to Privacy and Security for Internet-of-Things,55121,001,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS5511,Programming Techniques,22505,001,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,3.0,2,Main
+202636,2026 Fall,CIS5512,Operating Systems,22504,001,Justin Y. Shi,VGVhY2hlci0xODAwOTI3,Philosophy,4.2,2.1,,0,Main
+202636,2026 Fall,CIS5517,Data-Intensive and Cloud Computing,54101,001,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS5525,Deep Learning,53396,001,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS5526,Machine Learning,22508,001,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,3.0,2,Main
+202636,2026 Fall,CIS5526,Machine Learning,22508,001,Vahid Mahzoon,VGVhY2hlci0yNzU4ODQ1,Mathematics,4.7,3.3,,0,Main
+202636,2026 Fall,CIS5590,Topics in Computer Science,46955,001,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS5590,Topics in Computer Science,50551,002,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,4.0,1,Main
+202636,2026 Fall,CIS5590,Vision-Language Models,60045,701,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS5603,Artificial Intelligence,53397,001,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2296,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2297,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2344,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2345,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2346,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2347,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2348,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2349,009,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2350,010,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2351,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2390,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,21939,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,21940,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,21941,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,21942,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,24627,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,41244,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,41251,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,42093,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,42502,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,42505,024,Mary G. Giraldo,VGVhY2hlci0yNjIyNzky,Computer & Information Sciences,2.6,2.3,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42103,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42122,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42509,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42510,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42511,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42512,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42513,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42514,009,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42515,010,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42516,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42517,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42518,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42519,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42520,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42521,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42522,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42523,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42524,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42525,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42526,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2352,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2353,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2354,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2355,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2356,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2357,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2358,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2359,009,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,41254,010,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,41255,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42582,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42583,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42584,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42585,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42586,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42587,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42588,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42589,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42590,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42591,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,2362,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,2363,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,2364,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,2365,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,21189,006,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,21190,007,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,21191,008,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,21192,009,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,33084,010,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41271,011,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41278,012,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41280,013,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41281,014,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41284,015,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41286,016,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41288,017,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41289,018,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,42531,019,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,42532,020,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,42533,021,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51616,001,Jody-Ann K. Forrester-Small,VGVhY2hlci0zMTQ3ODg2,Psychology,1.8,3,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51617,002,Jody-Ann K. Forrester-Small,VGVhY2hlci0zMTQ3ODg2,Psychology,1.8,3,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51618,003,Justin Y. Shi,VGVhY2hlci0xODAwOTI3,Philosophy,4.2,2.1,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51624,004,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51625,005,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51627,006,Alex Pang,VGVhY2hlci0yODc0Nzk4,Computer & Information Sciences,5,2.5,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51628,007,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,2360,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,2361,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,22515,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41290,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41291,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41292,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41293,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41294,009,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41295,010,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41296,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41297,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41298,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41300,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41302,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41304,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41305,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41306,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41307,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,42537,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,42538,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,49283,024,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,2367,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,2368,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7415,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7416,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7417,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7418,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,21193,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,21194,009,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,21195,010,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41309,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41310,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41311,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41312,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41313,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41314,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41315,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41316,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41317,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,42596,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,42597,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,49285,024,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,2369,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41319,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,21779,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,21780,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,21781,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,24047,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,24049,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,24050,009,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,24481,010,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,24482,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,24483,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41320,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41321,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41322,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41323,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41324,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41325,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41326,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,42602,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,42603,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,42604,022,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,49275,023,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,49287,024,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,49288,025,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS0822,Technological Horizons: Information Technology in the 21st Century,31560,002,Christopher Biehl,VGVhY2hlci02MjE0Mjg=,Computer Science,4.2,2.7,3.2,15,Main
+202636,2026 Fall,CIS0822,Technological Horizons: Information Technology in the 21st Century,43609,003,Christopher Biehl,VGVhY2hlci02MjE0Mjg=,Computer Science,4.2,2.7,3.2,15,Main
+202636,2026 Fall,CIS0835,Cyberspace &amp; Society,55453,551,Maria Bruccoleri,VGVhY2hlci0zODQ2MTI=,Mathematics,4.3,2.9,,0,Rome
+202636,2026 Fall,CIS0835,Cyberspace &amp; Society,6028,701,A.J. Harnak,VGVhY2hlci0yMDU5Nzg3,Computer Science,4.5,3,,0,Main
+202636,2026 Fall,CIS0835,Cyberspace &amp; Society,52408,750,Hani Karam,VGVhY2hlci0yNjcyMzY2,Computer Science,2.3,3.8,3.5,4,Japan
+202636,2026 Fall,CIS0835,Cyberspace &amp; Society,59581,801,Heba ABBADI,VGVhY2hlci0xODk2MjUw,French,4,2.2,,0,Japan Kyoto
+202636,2026 Fall,CIS1001,Introduction to Academics in Computer Science,5313,001,Dominique Kliger,VGVhY2hlci00NzgyMTU=,Public Health,4.3,3.5,,0,Main
+202636,2026 Fall,CIS1001,Introduction to Academics in Computer Science,58968,750,Heba ABBADI,VGVhY2hlci0xODk2MjUw,French,4,2.2,,0,Japan
+202636,2026 Fall,CIS1001,Introduction to Academics in Computer Science,56574,801,James Howes IV,VGVhY2hlci0zMTE4NTAz,Computer & Information Systems,0,0,,0,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1001,Introduction to Academics in Computer Science,58628,802,Congqin Chen,VGVhY2hlci0xMDc0MTY5,Mathematics,4.2,3.1,,0,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,26360,002,Andrew B. Rosen,VGVhY2hlci0yMTczNDcy,Computer Science,4.5,2.6,2.5,50,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,26360,002,Negar Mohammadi Koushki,,,,,,0,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,28567,004,Andrew B. Rosen,VGVhY2hlci0yMTczNDcy,Computer Science,4.5,2.6,2.5,50,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,28567,004,Farnoush  Nilizadeh,,,,,,0,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,46894,006,Andrew B. Rosen,VGVhY2hlci0yMTczNDcy,Computer Science,4.5,2.6,2.5,50,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,46894,006,Yihan Zhang,VGVhY2hlci0yMDkwNjQ3,Engineering,2.8,3.5,,0,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,42778,007,Andrew B. Rosen,VGVhY2hlci0yMTczNDcy,Computer Science,4.5,2.6,2.5,50,Main
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,52438,801,Vasileios Tserolas,VGVhY2hlci0yNzExMTc4,Computer Science,2.9,3.1,3.214,14,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,55354,802,Vasileios Tserolas,VGVhY2hlci0yNzExMTc4,Computer Science,2.9,3.1,3.214,14,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,57477,803,Indra Priyadarsini,,,,,,0,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1051,Introduction to Problem Solving and Programming in Python,58681,804,Kwanjira Kaewfak,,,,,,0,Japan Kyoto
+202636,2026 Fall,CIS1057,Computer Programming in C,52434,770,Hani Karam,VGVhY2hlci0yNjcyMzY2,Computer Science,2.3,3.8,3.818,11,Japan
+202636,2026 Fall,CIS1057,Computer Programming in C,57478,801,James Howes IV,VGVhY2hlci0zMTE4NTAz,Computer & Information Systems,0,0,,0,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1057,Computer Programming in C,58627,802,Kosuke Imamura,,,,,,0,Japan Kyoto
+202636,2026 Fall,CIS1057,Computer Programming in C,58673,803,James Howes IV,VGVhY2hlci0zMTE4NTAz,Computer & Information Systems,0,0,,0,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1068,Program Design and Abstraction,7274,001,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,2.796,54,Main
+202636,2026 Fall,CIS1068,Program Design and Abstraction,7274,001,Hirsa Kia,VGVhY2hlci0xMTM3NzM4,Engineering,2.7,3.5,,0,Main
+202636,2026 Fall,CIS1068,Program Design and Abstraction,16395,002,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,2.796,54,Main
+202636,2026 Fall,CIS1068,Program Design and Abstraction,16395,002,Yang Zhao,VGVhY2hlci00OTQ4Nzg=,Sociology,4.5,2.7,,0,Main
+202636,2026 Fall,CIS1068,Program Design and Abstraction,43628,003,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,2.796,54,Main
+202636,2026 Fall,CIS1068,Program Design and Abstraction,43628,003,Zijie Tang,VGVhY2hlci0xOTE2MzI3,Physics,3.6,2.8,,0,Main
+202636,2026 Fall,CIS1068,Program Design and Abstraction,52435,770,Hani Karam,VGVhY2hlci0yNjcyMzY2,Computer Science,2.3,3.8,,0,Japan
+202636,2026 Fall,CIS1068,Program Design and Abstraction,53782,771,Hani Karam,VGVhY2hlci0yNjcyMzY2,Computer Science,2.3,3.8,,0,Japan
+202636,2026 Fall,CIS1068,Program Design and Abstraction,59575,802,Kwanjira Kaewfak,,,,,,0,Japan Kyoto
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,43632,002,Alex Pang,VGVhY2hlci0yODc0Nzk4,Computer & Information Sciences,5,2.5,2.0,4,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,43841,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,3.958,24,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,21412,004,Sheri Stahler,VGVhY2hlci0yNjU2MzUy,Computer & Information Sciences,4.9,2.5,2.519,27,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,21412,004,Parsa Esmaeilkhani,,,,,,0,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,28334,005,Edward T. Crotty,VGVhY2hlci0xNTE2NDc4,Computer & Information Sciences,2.3,3.5,3.265,34,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,28334,005,Mathew Kuruvilla,VGVhY2hlci0yNTAyODE4,Accounting,4.3,3,,0,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,29886,006,Sheri Stahler,VGVhY2hlci0yNjU2MzUy,Computer & Information Sciences,4.9,2.5,2.519,27,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,29886,006,Mathew Kuruvilla,VGVhY2hlci0yNTAyODE4,Accounting,4.3,3,,0,Main
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,52440,801,Vasileios Tserolas,VGVhY2hlci0yNzExMTc4,Computer Science,2.9,3.1,,0,Japan
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,55355,802,Vasileios Tserolas,VGVhY2hlci0yNzExMTc4,Computer Science,2.9,3.1,,0,Japan
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,57479,803,Mau Hernandes,,,,,,0,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS1166,Mathematical Concepts in Computing I,59576,804,Kwanjira Kaewfak,,,,,,0,Japan Kyoto
+202636,2026 Fall,CIS2033,Computational Probability and Statistics,43638,001,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,3.771,35,Main
+202636,2026 Fall,CIS2033,Computational Probability and Statistics,43639,002,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,3.771,35,Main
+202636,2026 Fall,CIS2033,Computational Probability and Statistics,43640,003,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,5.0,12,Main
+202636,2026 Fall,CIS2033,Computational Probability and Statistics,43641,004,Emily Thyrum,VGVhY2hlci0yOTQzMTQx,Computer Science,4.8,1.5,,0,Main
+202636,2026 Fall,CIS2033,Computational Probability and Statistics,52442,801,Johannes Middeke,VGVhY2hlci0zMTMxMjQ4,Computer Science,1,5,,0,Japan
+202636,2026 Fall,CIS2033,Computational Probability and Statistics,57270,802,Joao Fonseca,VGVhY2hlci0zMDM1NzI5,Mathematics,5,2,,0,Japan
+202636,2026 Fall,CIS2082,Independent Research I,24629,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,24630,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,38362,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,38363,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,38365,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41151,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41152,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41153,009,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41154,010,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41155,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41156,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41157,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41158,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41159,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41160,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41161,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41162,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,41163,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,48990,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,49020,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,49021,022,Justin Y. Shi,VGVhY2hlci0xODAwOTI3,Philosophy,4.2,2.1,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,49022,023,Dominic Letarte,VGVhY2hlci0yNDg3Njg0,Computer & Information Sciences,4.6,2,,0,Main
+202636,2026 Fall,CIS2082,Independent Research I,49023,024,Edward T. Crotty,VGVhY2hlci0xNTE2NDc4,Computer & Information Sciences,2.3,3.5,,0,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,4550,001,Ola Ajaj,VGVhY2hlci0xODgzOTc3,Computer Science,4,2.9,3.5,58,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,4550,001,Qi Chen,VGVhY2hlci0yNDQyMTI2,Communication,5,2,,0,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,41342,002,Ola Ajaj,VGVhY2hlci0xODgzOTc3,Computer Science,4,2.9,3.5,58,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,41342,002,Qi Chen,VGVhY2hlci0yNDQyMTI2,Communication,5,2,,0,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,23416,003,Ola Ajaj,VGVhY2hlci0xODgzOTc3,Computer Science,4,2.9,3.5,58,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,23416,003,Nasif Fahmid Prangon,,,,,,0,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,54330,701,Justin Y. Shi,VGVhY2hlci0xODAwOTI3,Philosophy,4.2,2.1,,0,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,54330,701,Bo Jiang,VGVhY2hlci0yMDU3MDIz,Finance,4.8,2.2,,0,Main
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,55356,801,Farid Nakhle,VGVhY2hlci0zMDEwNDMx,Computer Science,5,2.8,3.0,1,Japan
+202636,2026 Fall,CIS2107,Computer Systems and Low-Level Programming,57480,802,Farid Nakhle,VGVhY2hlci0zMDEwNDMx,Computer Science,5,2.8,3.0,1,Japan
+202636,2026 Fall,CIS2109,Database Management Systems,4787,001,Nancy Polychronopoulou,VGVhY2hlci0yNjg0MjUz,Computer Science,2.1,3.2,4.167,18,Main
+202636,2026 Fall,CIS2109,Database Management Systems,4787,001,Faegheh Seifhashemi,,,,,,0,Main
+202636,2026 Fall,CIS2109,Database Management Systems,4788,002,Nancy Polychronopoulou,VGVhY2hlci0yNjg0MjUz,Computer Science,2.1,3.2,4.167,18,Main
+202636,2026 Fall,CIS2109,Database Management Systems,4788,002,Faegheh Seifhashemi,,,,,,0,Main
+202636,2026 Fall,CIS2166,Mathematical Concepts in Computing II,21368,001,Emily Thyrum,VGVhY2hlci0yOTQzMTQx,Computer Science,4.8,1.5,1.429,7,Main
+202636,2026 Fall,CIS2166,Mathematical Concepts in Computing II,21368,001,Sanobar Rustamova,,,,,,0,Main
+202636,2026 Fall,CIS2166,Mathematical Concepts in Computing II,31502,002,Emily Thyrum,VGVhY2hlci0yOTQzMTQx,Computer Science,4.8,1.5,1.429,7,Main
+202636,2026 Fall,CIS2166,Mathematical Concepts in Computing II,31502,002,Sanobar Rustamova,,,,,,0,Main
+202636,2026 Fall,CIS2166,Mathematical Concepts in Computing II,59563,004,David Dobor,VGVhY2hlci0yMjA2OTk2,Computer Science,3.3,3.4,3.378,37,Main
+202636,2026 Fall,CIS2166,Mathematical Concepts in Computing II,52439,801,Joao Fonseca,VGVhY2hlci0zMDM1NzI5,Mathematics,5,2,2.0,2,Japan
+202636,2026 Fall,CIS2168,Data Structures,16416,003,Cindy Li,VGVhY2hlci0yNjg1MTYy,Computer & Information Systems,3.8,2.5,2.579,19,Main
+202636,2026 Fall,CIS2168,Data Structures,16416,003,Abdulrahman Alharbi,,,,,,0,Main
+202636,2026 Fall,CIS2168,Data Structures,21440,004,Cindy Li,VGVhY2hlci0yNjg1MTYy,Computer & Information Systems,3.8,2.5,2.579,19,Main
+202636,2026 Fall,CIS2168,Data Structures,21440,004,Iman Qaiser,,,,,,0,Main
+202636,2026 Fall,CIS2168,Data Structures,29893,005,David Dobor,VGVhY2hlci0yMjA2OTk2,Computer Science,3.3,3.4,3.889,9,Main
+202636,2026 Fall,CIS2168,Data Structures,29893,005,Iman Qaiser,,,,,,0,Main
+202636,2026 Fall,CIS2168,Data Structures,31819,006,David Dobor,VGVhY2hlci0yMjA2OTk2,Computer Science,3.3,3.4,3.889,9,Main
+202636,2026 Fall,CIS2168,Data Structures,31819,006,Daniel Saranovic,VGVhY2hlci0yODQxMDY1,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS2168,Data Structures,59612,008,Christopher M. Pascucci,VGVhY2hlci05OTUwNDI=,Computer Science,3.5,3.7,,0,Main
+202636,2026 Fall,CIS2168,Data Structures,33356,701,Nan Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS2168,Data Structures,33356,701,Daniel Yee,VGVhY2hlci0yNjY4MDkx,Computer & Information Sciences,4.8,2.8,2.8,5,Main
+202636,2026 Fall,CIS2229,"Architecture, Operating Systems and Networking",19178,001,Claudia Pine-Simon,VGVhY2hlci0zNjcyMjM=,Computer Science,3.6,2.7,2.875,24,Main
+202636,2026 Fall,CIS2229,"Architecture, Operating Systems and Networking",25500,002,Claudia Pine-Simon,VGVhY2hlci0zNjcyMjM=,Computer Science,3.6,2.7,2.875,24,Main
+202636,2026 Fall,CIS3100,Special Topics in CIS,57374,001,Carl Williams,VGVhY2hlci0yNzA1NTA2,Computer & Information Sciences,3.7,2.4,,0,Main
+202636,2026 Fall,CIS3100,Special Topics in CIS,60044,002,Carl Williams,VGVhY2hlci0yNzA1NTA2,Computer & Information Sciences,3.7,2.4,,0,Main
+202636,2026 Fall,CIS3100,Special Topics in CIS,57268,770,Hani Karam,VGVhY2hlci0yNjcyMzY2,Computer Science,2.3,3.8,,0,Japan
+202636,2026 Fall,CIS3203,Introduction to Artificial Intelligence,59564,001,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS3203,Introduction to Artificial Intelligence,58966,801,,,,,,,0,Japan
+202636,2026 Fall,CIS3207,Introduction to Systems Programming and Operating Systems,4308,001,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS3207,Introduction to Systems Programming and Operating Systems,24856,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS3207,Introduction to Systems Programming and Operating Systems,29894,003,Tamer Aldwairi,VGVhY2hlci0yNjE5Mzky,Computer & Information Sciences,5,2.9,3.0,13,Main
+202636,2026 Fall,CIS3207,Introduction to Systems Programming and Operating Systems,38749,004,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS3207,Introduction to Systems Programming and Operating Systems,52443,801,Farid Nakhle,VGVhY2hlci0zMDEwNDMx,Computer Science,5,2.8,2.667,3,Japan
+202636,2026 Fall,CIS3211,"Automata, Computability, and Languages",57373,001,Anthony Hughes,VGVhY2hlci04MDE4MzA=,Computer Science,2.7,3,,0,Main
+202636,2026 Fall,CIS3217,Computer Architecture,55068,001,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS3223,Data Structures and Algorithms,23956,001,Anthony Hughes,VGVhY2hlci04MDE4MzA=,Computer Science,2.7,3,3.5,20,Main
+202636,2026 Fall,CIS3223,Data Structures and Algorithms,23956,001,Faezeh Rajabi Kouchi,,,,,,0,Main
+202636,2026 Fall,CIS3223,Data Structures and Algorithms,57269,801,Johannes Middeke,VGVhY2hlci0zMTMxMjQ4,Computer Science,1,5,5.0,2,Japan
+202636,2026 Fall,CIS3281,Cooperative Education Experience in Information Science &amp; Technology,1417,001,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS3296,Software Design,39558,001,Shuvra Chakraborty,VGVhY2hlci0yOTM1NjU3,Computer & Information Systems,4,3,,0,Main
+202636,2026 Fall,CIS3296,Software Design,39561,003,Abhudaya Shrivastava,,,,,,0,Main
+202636,2026 Fall,CIS3296,Software Design,39561,003,Mounika R. Hospet,VGVhY2hlci0zMDMzMDQz,Computer Science,5,2.5,3.0,1,Main
+202636,2026 Fall,CIS3296,Software Design,42614,004,Abhudaya Shrivastava,,,,,,0,Main
+202636,2026 Fall,CIS3296,Software Design,42614,004,Mounika R. Hospet,VGVhY2hlci0zMDMzMDQz,Computer Science,5,2.5,3.0,1,Main
+202636,2026 Fall,CIS3296,Software Design,56178,005,Ian T. Applebaum,VGVhY2hlci0yODQwOTY4,Computer Science,4.1,2.5,2.75,4,Main
+202636,2026 Fall,CIS3296,Software Design,56178,005,Mohammad Siahkamari,VGVhY2hlci0xMTM3NzM4,Engineering,2.7,3.5,,0,Main
+202636,2026 Fall,CIS3296,Software Design,59573,006,Mounika R. Hospet,VGVhY2hlci0zMDMzMDQz,Computer Science,5,2.5,3.0,1,Main
+202636,2026 Fall,CIS3296,Software Design,56604,801,,,,,,,0,Japan
+202636,2026 Fall,CIS3296,Software Design,58971,802,,,,,,,0,Japan
+202636,2026 Fall,CIS3308,Web Application Programming,38750,001,Sally Kyvernitis,VGVhY2hlci0xMDc0MjQw,Computer Science,3.3,3.1,3.875,8,Main
+202636,2026 Fall,CIS3309,Component-Based Software Design,9465,001,Christopher M. Pascucci,VGVhY2hlci05OTUwNDI=,Computer Science,3.5,3.7,4.154,13,Main
+202636,2026 Fall,CIS3309,Component-Based Software Design,9465,001,Youyuan Liu,VGVhY2hlci0yOTU4MTEy,Computer & Information Systems,5,1.7,,0,Main
+202636,2026 Fall,CIS3329,Network Architectures,19198,001,Claudia Pine-Simon,VGVhY2hlci0zNjcyMjM=,Computer Science,3.6,2.7,2.667,3,Main
+202636,2026 Fall,CIS3342,Server-Side Web Application Development,21452,001,Christopher M. Pascucci,VGVhY2hlci05OTUwNDI=,Computer Science,3.5,3.7,4.259,27,Main
+202636,2026 Fall,CIS3342,Server-Side Web Application Development,21452,001,Pramita Pandit,,,,,,0,Main
+202636,2026 Fall,CIS3344,Client-Side Scripting for the Web,30072,001,Sally Kyvernitis,VGVhY2hlci0xMDc0MjQw,Computer Science,3.3,3.1,3.176,17,Main
+202636,2026 Fall,CIS3381,Cooperative Education Experience in Computer Science,6011,001,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS3381,Cooperative Education Experience in Computer Science,54499,801,Hani Karam,VGVhY2hlci0yNjcyMzY2,Computer Science,2.3,3.8,,0,Japan
+202636,2026 Fall,CIS3441,Software Security,57372,001,Derek Fisher,VGVhY2hlci0yNjM0NDEw,Computer & Information Sciences,4.5,1.2,1.0,4,Main
+202636,2026 Fall,CIS3441,Software Security,46910,701,Derek Fisher,VGVhY2hlci0yNjM0NDEw,Computer & Information Sciences,4.5,1.2,1.0,4,Main
+202636,2026 Fall,CIS3515,Introduction to Mobile Application Development,27114,001,Karl Morris,VGVhY2hlci0xOTIyNzQ0,Computer Science,3.6,3.3,3.611,18,Main
+202636,2026 Fall,CIS3515,Introduction to Mobile Application Development,27114,001,Yi Qu,VGVhY2hlci0yMTQwMDky,Accounting,4.2,3.1,,0,Main
+202636,2026 Fall,CIS3515,Introduction to Mobile Application Development,27990,002,Karl Morris,VGVhY2hlci0xOTIyNzQ0,Computer Science,3.6,3.3,3.611,18,Main
+202636,2026 Fall,CIS3515,Introduction to Mobile Application Development,27990,002,Yi Qu,VGVhY2hlci0yMTQwMDky,Accounting,4.2,3.1,,0,Main
+202636,2026 Fall,CIS3603,User Experience Design,30086,001,Kyle Romain,VGVhY2hlci0yODMyNzMx,Computer & Information Sciences,3.1,2.3,2.25,8,Main
+202636,2026 Fall,CIS3603,User Experience Design,48648,002,Ryan Burke,VGVhY2hlci0yNjUxODg1,Computer & Information Sciences,4.5,3.5,,0,Main
+202636,2026 Fall,CIS3603,User Experience Design,44099,003,Kyle Romain,VGVhY2hlci0yODMyNzMx,Computer & Information Sciences,3.1,2.3,2.25,8,Main
+202636,2026 Fall,CIS3605,Introduction to Digital Forensics,27105,701,Shuvra Chakraborty,VGVhY2hlci0yOTM1NjU3,Computer & Information Systems,4,3,,0,Main
+202636,2026 Fall,CIS3605,Introduction to Digital Forensics,39753,702,Shuvra Chakraborty,VGVhY2hlci0yOTM1NjU3,Computer & Information Systems,4,3,,0,Main
+202636,2026 Fall,CIS3605,Introduction to Digital Forensics,59546,801,Farid Nakhle,VGVhY2hlci0zMDEwNDMx,Computer Science,5,2.8,,0,Japan
+202636,2026 Fall,CIS3755,Introduction to Information Visualization,59824,002,Ke Fan,VGVhY2hlci0xODk3ODM3,Law,4.7,3.1,,0,Main
+202636,2026 Fall,CIS3775,Information Technology Project Management,41212,001,Christopher R. Kane,VGVhY2hlci05OTUwNDI=,Computer Science,3.5,3.7,,0,Main
+202636,2026 Fall,CIS3775,Information Technology Project Management,41212,001,Robert Spielberger,VGVhY2hlci0yMDU2NTkz,Information Systems,4.2,2.4,,0,Main
+202636,2026 Fall,CIS4105,Information Technology Process Management,24026,001,Vana Khurana,VGVhY2hlci0yNTM3MDE5,Computer Science,1.4,2.6,3.333,3,Main
+202636,2026 Fall,CIS4105,Information Technology Process Management,24026,001,Weiyi Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,1413,001,Justin Y. Shi,VGVhY2hlci0xODAwOTI3,Philosophy,4.2,2.1,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,2110,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,2292,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,2294,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,2295,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42543,006,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42544,007,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42545,008,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42546,009,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42547,010,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42548,011,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42549,012,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42550,013,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42551,014,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42553,015,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42554,016,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42555,017,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42556,018,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42557,019,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42558,020,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42559,021,Alex Pang,VGVhY2hlci0yODc0Nzk4,Computer & Information Sciences,5,2.5,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42560,022,Dominic Letarte,VGVhY2hlci0yNDg3Njg0,Computer & Information Sciences,4.6,2,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42561,023,Karl Morris,VGVhY2hlci0xOTIyNzQ0,Computer Science,3.6,3.3,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,42562,024,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS4282,Independent Study,49353,025,Christopher M. Pascucci,VGVhY2hlci05OTUwNDI=,Computer Science,3.5,3.7,,0,Main
+202636,2026 Fall,CIS4296,Information Systems Analysis and Design,4434,001,Jeet Shah,VGVhY2hlci0yMTcwOTA3,Neuroscience,4.9,3.4,,0,Main
+202636,2026 Fall,CIS4296,Information Systems Analysis and Design,33200,002,Tejas B. Patel,VGVhY2hlci0xNzQ0MDg3,Chemistry,4.8,2,,0,Main
+202636,2026 Fall,CIS4330,Current Topics in Information Science &amp; Technology,38762,001,Carl Williams,VGVhY2hlci0yNzA1NTA2,Computer & Information Sciences,3.7,2.4,2.2,5,Main
+202636,2026 Fall,CIS4330,Current Topics in Information Science &amp; Technology,43732,002,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS4330,Current Topics in Information Science &amp; Technology,56546,702,Ayodele K. Duyile,VGVhY2hlci0zMTQ3ODg2,Psychology,1.8,3,,0,Main
+202636,2026 Fall,CIS4331,Principles of Database Systems,55377,001,Cindy Li,VGVhY2hlci0yNjg1MTYy,Computer & Information Systems,3.8,2.5,,0,Main
+202636,2026 Fall,CIS4331,Principles of Database Systems,55377,001,Mohammad Siahkamari,VGVhY2hlci0xMTM3NzM4,Engineering,2.7,3.5,,0,Main
+202636,2026 Fall,CIS4345,Introduction to Cloud Computing,55119,701,Sonny J. Chang,VGVhY2hlci04NTM5OTk=,Psychology,2.4,3.3,,0,Main
+202636,2026 Fall,CIS4360,Seminar on Topics in Computer Science,38764,001,Carl Williams,VGVhY2hlci0yNzA1NTA2,Computer & Information Sciences,3.7,2.4,2.75,4,Main
+202636,2026 Fall,CIS4360,Seminar on Topics in Computer Science,41973,002,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS4378,Computer and Network Security,57375,001,Sanchari Biswas,VGVhY2hlci0yODE3MzU5,Computer & Information Systems,0,0,,0,Main
+202636,2026 Fall,CIS4378,Computer and Network Security,57375,001,Zijie Tang,VGVhY2hlci0xOTE2MzI3,Physics,3.6,2.8,,0,Main
+202636,2026 Fall,CIS4396,Information Systems Implementation,19282,001,Sheila Bishop,VGVhY2hlci0zNjgxODc=,English,3.2,3.1,,0,Main
+202636,2026 Fall,CIS4396,Information Systems Implementation,19282,001,Robert J. Zahorchak,VGVhY2hlci04MDE4MzQ=,Computer Science,3.7,3.4,,0,Main
+202636,2026 Fall,CIS4397,Independent Research in Computer Science,8702,001,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,,0,Main
+202636,2026 Fall,CIS4397,Independent Research in Computer Science,46534,002,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,,0,Main
+202636,2026 Fall,CIS4397,Independent Research in Computer Science,46535,003,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,,0,Main
+202636,2026 Fall,CIS4397,Independent Research in Computer Science,46536,004,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,,0,Main
+202636,2026 Fall,CIS4397,Independent Research in Computer Science,46640,005,John Fiore,VGVhY2hlci0yNDk2OTA=,Computer Science,4.4,2.9,,0,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,8650,001,Kyle D. Lee,VGVhY2hlci0xNTYyNTAz,English,4.1,1.6,,0,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,8650,001,Ian T. Applebaum,VGVhY2hlci0yODQwOTY4,Computer Science,4.1,2.5,2.417,12,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,30079,002,Ian T. Applebaum,VGVhY2hlci0yODQwOTY4,Computer Science,4.1,2.5,2.417,12,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,30079,002,Thanh P. Nguyen,VGVhY2hlci0zMDQyMTIx,Computer Science,5,1.4,,0,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,43736,004,Tamer Aldwairi,VGVhY2hlci0yNjE5Mzky,Computer & Information Sciences,5,2.9,2.0,1,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,43736,004,Bowen Xu,VGVhY2hlci0xMjMzMTQ5,STOC,3.8,2.5,,0,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,50462,005,Tamer Aldwairi,VGVhY2hlci0yNjE5Mzky,Computer & Information Sciences,5,2.9,2.0,1,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,50462,005,Tangrui Li,VGVhY2hlci0yMjA0NzE4,Finance,1.7,3.9,,0,Main
+202636,2026 Fall,CIS4398,Projects in Computer Science,57482,801,Amit Khare,,,,,,0,Japan
+202636,2026 Fall,CIS4398,Projects in Computer Science,59547,802,Amit Khare,,,,,,0,Japan
+202636,2026 Fall,CIS4419,Securing the Internet of Things,50468,001,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS4517,Data-Intensive and Cloud Computing,54100,001,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,5.0,1,Main
+202636,2026 Fall,CIS4517,Data-Intensive and Cloud Computing,54100,001,Bowen Xu,VGVhY2hlci0xMjMzMTQ5,STOC,3.8,2.5,,0,Main
+202636,2026 Fall,CIS4526,Foundations of Machine Learning,31752,001,Zhuoan Zhou,VGVhY2hlci0yNDYyNjcw,Earth amp Environmental Sciences,0,0,,0,Main
+202636,2026 Fall,CIS4526,Foundations of Machine Learning,31752,001,Alex Pang,VGVhY2hlci0yODc0Nzk4,Computer & Information Sciences,5,2.5,2.667,6,Main
+202636,2026 Fall,CIS4526,Foundations of Machine Learning,57483,801,Mau Hernandes,,,,,,0,Japan
+202636,2026 Fall,CIS4626,Introduction to Deep Learning and Large Language Models,59569,001,Alex Pang,VGVhY2hlci0yODc0Nzk4,Computer & Information Sciences,5,2.5,,0,Main
+202636,2026 Fall,CIS4696,Ethical Hacking and Intrusion Forensics,58761,001,Sonny J. Chang,VGVhY2hlci04NTM5OTk=,Psychology,2.4,3.3,,0,Main
+202636,2026 Fall,CIS4696,Ethical Hacking and Intrusion Forensics,58762,002,Derek Fisher,VGVhY2hlci0yNjM0NDEw,Computer & Information Sciences,4.5,1.2,,0,Main
+202636,2026 Fall,CIS5002,Database Design &amp; Programming,41457,701,Nancy Polychronopoulou,VGVhY2hlci0yNjg0MjUz,Computer Science,2.1,3.2,,0,Main
+202636,2026 Fall,CIS5002,Database Design &amp; Programming,41457,701,Shelly Gupta,VGVhY2hlci0yNzk2NTcz,Marketing & Supply Chain Mgmt.,0,0,,0,Main
+202636,2026 Fall,CIS5011,Programming and Data Structure,22396,001,Anthony Hughes,VGVhY2hlci04MDE4MzA=,Computer Science,2.7,3,,0,Main
+202636,2026 Fall,CIS5012,System Software and Operating Systems,58760,001,Tamer Aldwairi,VGVhY2hlci0yNjE5Mzky,Computer & Information Sciences,5,2.9,,0,Main
+202636,2026 Fall,CIS5015,Scripting for Sciences and Business,44294,001,Justin Y. Shi,VGVhY2hlci0xODAwOTI3,Philosophy,4.2,2.1,,0,Main
+202636,2026 Fall,CIS5016,Data Structures and Objects,41222,701,Andrew B. Rosen,VGVhY2hlci0yMTczNDcy,Computer Science,4.5,2.6,,0,Main
+202636,2026 Fall,CIS5105,IT Process Management,9474,001,Vana Khurana,VGVhY2hlci0yNTM3MDE5,Computer Science,1.4,2.6,,0,Main
+202636,2026 Fall,CIS5221,Introduction to Mobile Application Development,55379,701,Karl Morris,VGVhY2hlci0xOTIyNzQ0,Computer Science,3.6,3.3,,0,Main
+202636,2026 Fall,CIS5304,Network Technologies,53422,701,Sanchari Biswas,VGVhY2hlci0yODE3MzU5,Computer & Information Systems,0,0,,0,Main
+202636,2026 Fall,CIS5307,Software Security,59557,001,Derek Fisher,VGVhY2hlci0yNjM0NDEw,Computer & Information Sciences,4.5,1.2,,0,Main
+202636,2026 Fall,CIS5307,Software Security,59558,701,Derek Fisher,VGVhY2hlci0yNjM0NDEw,Computer & Information Sciences,4.5,1.2,,0,Main
+202636,2026 Fall,CIS5405,Introduction to Digital Forensics,46952,701,Shuvra Chakraborty,VGVhY2hlci0yOTM1NjU3,Computer & Information Systems,4,3,,0,Main
+202636,2026 Fall,CIS5413,Introduction to Privacy and Security for Internet-of-Things,55121,001,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS5511,Programming Techniques,22505,001,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,3.0,2,Main
+202636,2026 Fall,CIS5512,Operating Systems,22504,001,Justin Y. Shi,VGVhY2hlci0xODAwOTI3,Philosophy,4.2,2.1,,0,Main
+202636,2026 Fall,CIS5517,Data-Intensive and Cloud Computing,54101,001,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS5525,Deep Learning,53396,001,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS5526,Machine Learning,22508,001,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,3.0,2,Main
+202636,2026 Fall,CIS5526,Machine Learning,22508,001,Vahid Mahzoon,VGVhY2hlci0yNzU4ODQ1,Mathematics,4.7,3.3,,0,Main
+202636,2026 Fall,CIS5590,Topics in Computer Science,46955,001,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS5590,Topics in Computer Science,50551,002,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,4.0,1,Main
+202636,2026 Fall,CIS5590,Vision-Language Models,60045,701,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS5603,Artificial Intelligence,53397,001,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2296,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2297,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2344,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2345,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2346,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2347,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2348,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2349,009,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2350,010,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2351,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,2390,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,21939,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,21940,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,21941,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,21942,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,24627,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,41244,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,41251,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,42093,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,42502,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9182,Independent Study,42505,024,Mary G. Giraldo,VGVhY2hlci0yNjIyNzky,Computer & Information Sciences,2.6,2.3,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42103,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42122,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42509,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42510,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42511,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42512,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42513,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42514,009,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42515,010,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42516,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42517,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42518,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42519,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42520,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42521,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42522,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42523,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42524,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42525,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9282,Independent Study,42526,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2352,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2353,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2354,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2355,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2356,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2357,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2358,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,2359,009,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,41254,010,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,41255,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42582,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42583,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42584,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42585,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42586,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42587,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42588,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42589,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42590,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9991,Master&#39;s Research Projects,42591,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,2362,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,2363,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,2364,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,2365,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,21189,006,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,21190,007,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,21191,008,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,21192,009,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,33084,010,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41271,011,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41278,012,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41280,013,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41281,014,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41284,015,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41286,016,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41288,017,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,41289,018,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,42531,019,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,42532,020,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9994,Preliminary Examination Preparation,42533,021,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51616,001,Jody-Ann K. Forrester-Small,VGVhY2hlci0zMTQ3ODg2,Psychology,1.8,3,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51617,002,Jody-Ann K. Forrester-Small,VGVhY2hlci0zMTQ3ODg2,Psychology,1.8,3,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51618,003,Justin Y. Shi,VGVhY2hlci0xODAwOTI3,Philosophy,4.2,2.1,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51624,004,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51625,005,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51627,006,Alex Pang,VGVhY2hlci0yODc0Nzk4,Computer & Information Sciences,5,2.5,,0,Main
+202636,2026 Fall,CIS9995,Capstone Project,51628,007,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,2360,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,2361,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,22515,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41290,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41291,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41292,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41293,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41294,009,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41295,010,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41296,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41297,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41298,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41300,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41302,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41304,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41305,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41306,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,41307,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,42537,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,42538,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9996,Master&#39;s Thesis Research,49283,024,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,2367,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,2368,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7415,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7416,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7417,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7418,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,21193,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,21194,009,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,21195,010,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41309,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41310,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41311,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41312,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41313,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41314,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41315,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41316,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41317,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,42596,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,42597,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,49285,024,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,2369,002,Gene Kwatny,VGVhY2hlci0zMDA1MTAx,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41319,003,Richard Beigel,VGVhY2hlci04MTA3NDE=,Computer Science,1.9,3.7,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,21779,004,Yuzhou Chen,VGVhY2hlci0yMjA5Njgx,Earth  Environmental Sciences,3,1,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,21780,005,Eduard C. Dragut,VGVhY2hlci0yMDA1OTk4,Computer Science,3.7,3.2,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,21781,006,Hongchang Gao,VGVhY2hlci0yNjg5NTEx,Computer Science,3.6,3,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,24047,007,Xubin He,VGVhY2hlci0yNTc4NDE2,Computer amp Information Systems,2.8,4.2,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,24049,008,Krishna Kant,VGVhY2hlci0yNTQ4Mjc3,Computer Science,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,24050,009,Longin J. Latecki,VGVhY2hlci0xMTM0OTQ1,Computer Science,3.2,3,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,24481,010,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,24482,011,Zoran Obradovic,VGVhY2hlci0yNDM3ODk0,Computer & Information Sciences,5,4,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,24483,012,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41320,013,Sian Jin,VGVhY2hlci0yMTE5OTY5,Kinesiology,4,3.4,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41321,014,Richard Souvenir,VGVhY2hlci0yMzI4MTYx,Computer amp Information Sciences,1.9,4.9,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41322,015,Chiu C. Tan,VGVhY2hlci0yMDA1OTk0,Computer Science,0,0,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41323,016,Slobodan Vucetic,VGVhY2hlci0xMDgwMzY3,Computer Science,4,3.8,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41324,017,Anduo Wang,VGVhY2hlci0yNDQ5Mjg5,Computer & Information Systems,1.5,4.9,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41325,018,Pei Wang,VGVhY2hlci05OTExNzI=,Computer Science,2.4,3.4,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,41326,019,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,42602,020,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,42603,021,Jie Wu,VGVhY2hlci0yODI5MDY4,Computer & Information Sciences,0,0,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,42604,022,Yan Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,49275,023,Yu Wang,VGVhY2hlci0yNTA4MTE4,Marketing,1.7,4.3,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,49287,024,Xinghua Mindy Shi,VGVhY2hlci0zMDAwNjU1,Computer Science,5,1.5,,0,Main
+202636,2026 Fall,CIS9999,Dissertation Research,49288,025,Stephen MacNeil,VGVhY2hlci0yNzk2NTUy,Computer & Information Sciences,5,3.8,,0,Main

@@ -1,0 +1,801 @@
+term_code,term_desc,subject,course_number,course_id,course_title,crn,section,professor_name,campus
+202636,2026 Fall,CIS,0822,CIS0822,Technological Horizons: Information Technology in the 21st Century,31560,002,Christopher Biehl,Main
+202636,2026 Fall,CIS,0822,CIS0822,Technological Horizons: Information Technology in the 21st Century,43609,003,Christopher Biehl,Main
+202636,2026 Fall,CIS,0835,CIS0835,Cyberspace &amp; Society,55453,551,Maria Bruccoleri,Rome
+202636,2026 Fall,CIS,0835,CIS0835,Cyberspace &amp; Society,6028,701,A.J. Harnak,Main
+202636,2026 Fall,CIS,0835,CIS0835,Cyberspace &amp; Society,52408,750,Hani Karam,Japan
+202636,2026 Fall,CIS,0835,CIS0835,Cyberspace &amp; Society,59581,801,Heba ABBADI,Japan Kyoto
+202636,2026 Fall,CIS,1001,CIS1001,Introduction to Academics in Computer Science,5313,001,Dominique Kliger,Main
+202636,2026 Fall,CIS,1001,CIS1001,Introduction to Academics in Computer Science,58968,750,Heba ABBADI,Japan
+202636,2026 Fall,CIS,1001,CIS1001,Introduction to Academics in Computer Science,56574,801,James Howes IV,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1001,CIS1001,Introduction to Academics in Computer Science,58628,802,Congqin Chen,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,26360,002,Andrew B. Rosen,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,26360,002,Negar Mohammadi Koushki,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,28567,004,Andrew B. Rosen,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,28567,004,Farnoush  Nilizadeh,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,46894,006,Andrew B. Rosen,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,46894,006,Yihan Zhang,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,42778,007,Andrew B. Rosen,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,52438,801,Vasileios Tserolas,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,55354,802,Vasileios Tserolas,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,57477,803,Indra Priyadarsini,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,58681,804,Kwanjira Kaewfak,Japan Kyoto
+202636,2026 Fall,CIS,1057,CIS1057,Computer Programming in C,52434,770,Hani Karam,Japan
+202636,2026 Fall,CIS,1057,CIS1057,Computer Programming in C,57478,801,James Howes IV,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1057,CIS1057,Computer Programming in C,58627,802,Kosuke Imamura,Japan Kyoto
+202636,2026 Fall,CIS,1057,CIS1057,Computer Programming in C,58673,803,James Howes IV,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,7274,001,John Fiore,Main
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,7274,001,Hirsa Kia,Main
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,16395,002,John Fiore,Main
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,16395,002,Yang Zhao,Main
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,43628,003,John Fiore,Main
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,43628,003,Zijie Tang,Main
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,52435,770,Hani Karam,Japan
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,53782,771,Hani Karam,Japan
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,59575,802,Kwanjira Kaewfak,Japan Kyoto
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,43632,002,Alex Pang,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,43841,003,Richard Beigel,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,21412,004,Sheri Stahler,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,21412,004,Parsa Esmaeilkhani,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,28334,005,Edward T. Crotty,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,28334,005,Mathew Kuruvilla,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,29886,006,Sheri Stahler,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,29886,006,Mathew Kuruvilla,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,52440,801,Vasileios Tserolas,Japan
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,55355,802,Vasileios Tserolas,Japan
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,57479,803,Mau Hernandes,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,59576,804,Kwanjira Kaewfak,Japan Kyoto
+202636,2026 Fall,CIS,2033,CIS2033,Computational Probability and Statistics,43638,001,Richard Beigel,Main
+202636,2026 Fall,CIS,2033,CIS2033,Computational Probability and Statistics,43639,002,Richard Beigel,Main
+202636,2026 Fall,CIS,2033,CIS2033,Computational Probability and Statistics,43640,003,Anduo Wang,Main
+202636,2026 Fall,CIS,2033,CIS2033,Computational Probability and Statistics,43641,004,Emily Thyrum,Main
+202636,2026 Fall,CIS,2033,CIS2033,Computational Probability and Statistics,52442,801,Johannes Middeke,Japan
+202636,2026 Fall,CIS,2033,CIS2033,Computational Probability and Statistics,57270,802,Joao Fonseca,Japan
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,24629,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,24630,003,Richard Beigel,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,38362,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,38363,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,38365,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41151,007,Xubin He,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41152,008,Krishna Kant,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41153,009,Longin J. Latecki,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41154,010,Stephen MacNeil,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41155,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41156,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41157,013,Sian Jin,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41158,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41159,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41160,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41161,017,Anduo Wang,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41162,018,Pei Wang,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41163,019,Yan Wang,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,48990,020,Yu Wang,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,49020,021,Jie Wu,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,49021,022,Justin Y. Shi,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,49022,023,Dominic Letarte,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,49023,024,Edward T. Crotty,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,4550,001,Ola Ajaj,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,4550,001,Qi Chen,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,41342,002,Ola Ajaj,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,41342,002,Qi Chen,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,23416,003,Ola Ajaj,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,23416,003,Nasif Fahmid Prangon,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,54330,701,Justin Y. Shi,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,54330,701,Bo Jiang,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,55356,801,Farid Nakhle,Japan
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,57480,802,Farid Nakhle,Japan
+202636,2026 Fall,CIS,2109,CIS2109,Database Management Systems,4787,001,Nancy Polychronopoulou,Main
+202636,2026 Fall,CIS,2109,CIS2109,Database Management Systems,4787,001,Faegheh Seifhashemi,Main
+202636,2026 Fall,CIS,2109,CIS2109,Database Management Systems,4788,002,Nancy Polychronopoulou,Main
+202636,2026 Fall,CIS,2109,CIS2109,Database Management Systems,4788,002,Faegheh Seifhashemi,Main
+202636,2026 Fall,CIS,2166,CIS2166,Mathematical Concepts in Computing II,21368,001,Emily Thyrum,Main
+202636,2026 Fall,CIS,2166,CIS2166,Mathematical Concepts in Computing II,21368,001,Sanobar Rustamova,Main
+202636,2026 Fall,CIS,2166,CIS2166,Mathematical Concepts in Computing II,31502,002,Emily Thyrum,Main
+202636,2026 Fall,CIS,2166,CIS2166,Mathematical Concepts in Computing II,31502,002,Sanobar Rustamova,Main
+202636,2026 Fall,CIS,2166,CIS2166,Mathematical Concepts in Computing II,59563,004,David Dobor,Main
+202636,2026 Fall,CIS,2166,CIS2166,Mathematical Concepts in Computing II,52439,801,Joao Fonseca,Japan
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,16416,003,Cindy Li,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,16416,003,Abdulrahman Alharbi,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,21440,004,Cindy Li,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,21440,004,Iman Qaiser,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,29893,005,David Dobor,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,29893,005,Iman Qaiser,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,31819,006,David Dobor,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,31819,006,Daniel Saranovic,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,59612,008,Christopher M. Pascucci,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,33356,701,Nan Wang,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,33356,701,Daniel Yee,Main
+202636,2026 Fall,CIS,2229,CIS2229,"Architecture, Operating Systems and Networking",19178,001,Claudia Pine-Simon,Main
+202636,2026 Fall,CIS,2229,CIS2229,"Architecture, Operating Systems and Networking",25500,002,Claudia Pine-Simon,Main
+202636,2026 Fall,CIS,3100,CIS3100,Special Topics in CIS,57374,001,Carl Williams,Main
+202636,2026 Fall,CIS,3100,CIS3100,Special Topics in CIS,60044,002,Carl Williams,Main
+202636,2026 Fall,CIS,3100,CIS3100,Special Topics in CIS,57268,770,Hani Karam,Japan
+202636,2026 Fall,CIS,3203,CIS3203,Introduction to Artificial Intelligence,59564,001,Pei Wang,Main
+202636,2026 Fall,CIS,3203,CIS3203,Introduction to Artificial Intelligence,58966,801,,Japan
+202636,2026 Fall,CIS,3207,CIS3207,Introduction to Systems Programming and Operating Systems,4308,001,Gene Kwatny,Main
+202636,2026 Fall,CIS,3207,CIS3207,Introduction to Systems Programming and Operating Systems,24856,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,3207,CIS3207,Introduction to Systems Programming and Operating Systems,29894,003,Tamer Aldwairi,Main
+202636,2026 Fall,CIS,3207,CIS3207,Introduction to Systems Programming and Operating Systems,38749,004,Gene Kwatny,Main
+202636,2026 Fall,CIS,3207,CIS3207,Introduction to Systems Programming and Operating Systems,52443,801,Farid Nakhle,Japan
+202636,2026 Fall,CIS,3211,CIS3211,"Automata, Computability, and Languages",57373,001,Anthony Hughes,Main
+202636,2026 Fall,CIS,3217,CIS3217,Computer Architecture,55068,001,Krishna Kant,Main
+202636,2026 Fall,CIS,3223,CIS3223,Data Structures and Algorithms,23956,001,Anthony Hughes,Main
+202636,2026 Fall,CIS,3223,CIS3223,Data Structures and Algorithms,23956,001,Faezeh Rajabi Kouchi,Main
+202636,2026 Fall,CIS,3223,CIS3223,Data Structures and Algorithms,57269,801,Johannes Middeke,Japan
+202636,2026 Fall,CIS,3281,CIS3281,Cooperative Education Experience in Information Science &amp; Technology,1417,001,Gene Kwatny,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,39558,001,Shuvra Chakraborty,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,39561,003,Abhudaya Shrivastava,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,39561,003,Mounika R. Hospet,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,42614,004,Abhudaya Shrivastava,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,42614,004,Mounika R. Hospet,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,56178,005,Ian T. Applebaum,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,56178,005,Mohammad Siahkamari,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,59573,006,Mounika R. Hospet,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,56604,801,,Japan
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,58971,802,,Japan
+202636,2026 Fall,CIS,3308,CIS3308,Web Application Programming,38750,001,Sally Kyvernitis,Main
+202636,2026 Fall,CIS,3309,CIS3309,Component-Based Software Design,9465,001,Christopher M. Pascucci,Main
+202636,2026 Fall,CIS,3309,CIS3309,Component-Based Software Design,9465,001,Youyuan Liu,Main
+202636,2026 Fall,CIS,3329,CIS3329,Network Architectures,19198,001,Claudia Pine-Simon,Main
+202636,2026 Fall,CIS,3342,CIS3342,Server-Side Web Application Development,21452,001,Christopher M. Pascucci,Main
+202636,2026 Fall,CIS,3342,CIS3342,Server-Side Web Application Development,21452,001,Pramita Pandit,Main
+202636,2026 Fall,CIS,3344,CIS3344,Client-Side Scripting for the Web,30072,001,Sally Kyvernitis,Main
+202636,2026 Fall,CIS,3381,CIS3381,Cooperative Education Experience in Computer Science,6011,001,Gene Kwatny,Main
+202636,2026 Fall,CIS,3381,CIS3381,Cooperative Education Experience in Computer Science,54499,801,Hani Karam,Japan
+202636,2026 Fall,CIS,3441,CIS3441,Software Security,57372,001,Derek Fisher,Main
+202636,2026 Fall,CIS,3441,CIS3441,Software Security,46910,701,Derek Fisher,Main
+202636,2026 Fall,CIS,3515,CIS3515,Introduction to Mobile Application Development,27114,001,Karl Morris,Main
+202636,2026 Fall,CIS,3515,CIS3515,Introduction to Mobile Application Development,27114,001,Yi Qu,Main
+202636,2026 Fall,CIS,3515,CIS3515,Introduction to Mobile Application Development,27990,002,Karl Morris,Main
+202636,2026 Fall,CIS,3515,CIS3515,Introduction to Mobile Application Development,27990,002,Yi Qu,Main
+202636,2026 Fall,CIS,3603,CIS3603,User Experience Design,30086,001,Kyle Romain,Main
+202636,2026 Fall,CIS,3603,CIS3603,User Experience Design,48648,002,Ryan Burke,Main
+202636,2026 Fall,CIS,3603,CIS3603,User Experience Design,44099,003,Kyle Romain,Main
+202636,2026 Fall,CIS,3605,CIS3605,Introduction to Digital Forensics,27105,701,Shuvra Chakraborty,Main
+202636,2026 Fall,CIS,3605,CIS3605,Introduction to Digital Forensics,39753,702,Shuvra Chakraborty,Main
+202636,2026 Fall,CIS,3605,CIS3605,Introduction to Digital Forensics,59546,801,Farid Nakhle,Japan
+202636,2026 Fall,CIS,3755,CIS3755,Introduction to Information Visualization,59824,002,Ke Fan,Main
+202636,2026 Fall,CIS,3775,CIS3775,Information Technology Project Management,41212,001,Christopher R. Kane,Main
+202636,2026 Fall,CIS,3775,CIS3775,Information Technology Project Management,41212,001,Robert Spielberger,Main
+202636,2026 Fall,CIS,4105,CIS4105,Information Technology Process Management,24026,001,Vana Khurana,Main
+202636,2026 Fall,CIS,4105,CIS4105,Information Technology Process Management,24026,001,Weiyi Jin,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,1413,001,Justin Y. Shi,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,2110,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,2292,003,Richard Beigel,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,2294,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,2295,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42543,006,Xubin He,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42544,007,Krishna Kant,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42545,008,Longin J. Latecki,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42546,009,Stephen MacNeil,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42547,010,Zoran Obradovic,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42548,011,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42549,012,Sian Jin,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42550,013,John Fiore,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42551,014,Chiu C. Tan,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42553,015,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42554,016,Anduo Wang,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42555,017,Pei Wang,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42556,018,Yan Wang,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42557,019,Yu Wang,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42558,020,Jie Wu,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42559,021,Alex Pang,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42560,022,Dominic Letarte,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42561,023,Karl Morris,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42562,024,Hongchang Gao,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,49353,025,Christopher M. Pascucci,Main
+202636,2026 Fall,CIS,4296,CIS4296,Information Systems Analysis and Design,4434,001,Jeet Shah,Main
+202636,2026 Fall,CIS,4296,CIS4296,Information Systems Analysis and Design,33200,002,Tejas B. Patel,Main
+202636,2026 Fall,CIS,4330,CIS4330,Current Topics in Information Science &amp; Technology,38762,001,Carl Williams,Main
+202636,2026 Fall,CIS,4330,CIS4330,Current Topics in Information Science &amp; Technology,43732,002,Yan Wang,Main
+202636,2026 Fall,CIS,4330,CIS4330,Current Topics in Information Science &amp; Technology,56546,702,Ayodele K. Duyile,Main
+202636,2026 Fall,CIS,4331,CIS4331,Principles of Database Systems,55377,001,Cindy Li,Main
+202636,2026 Fall,CIS,4331,CIS4331,Principles of Database Systems,55377,001,Mohammad Siahkamari,Main
+202636,2026 Fall,CIS,4345,CIS4345,Introduction to Cloud Computing,55119,701,Sonny J. Chang,Main
+202636,2026 Fall,CIS,4360,CIS4360,Seminar on Topics in Computer Science,38764,001,Carl Williams,Main
+202636,2026 Fall,CIS,4360,CIS4360,Seminar on Topics in Computer Science,41973,002,Yan Wang,Main
+202636,2026 Fall,CIS,4378,CIS4378,Computer and Network Security,57375,001,Sanchari Biswas,Main
+202636,2026 Fall,CIS,4378,CIS4378,Computer and Network Security,57375,001,Zijie Tang,Main
+202636,2026 Fall,CIS,4396,CIS4396,Information Systems Implementation,19282,001,Sheila Bishop,Main
+202636,2026 Fall,CIS,4396,CIS4396,Information Systems Implementation,19282,001,Robert J. Zahorchak,Main
+202636,2026 Fall,CIS,4397,CIS4397,Independent Research in Computer Science,8702,001,John Fiore,Main
+202636,2026 Fall,CIS,4397,CIS4397,Independent Research in Computer Science,46534,002,John Fiore,Main
+202636,2026 Fall,CIS,4397,CIS4397,Independent Research in Computer Science,46535,003,John Fiore,Main
+202636,2026 Fall,CIS,4397,CIS4397,Independent Research in Computer Science,46536,004,John Fiore,Main
+202636,2026 Fall,CIS,4397,CIS4397,Independent Research in Computer Science,46640,005,John Fiore,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,8650,001,Kyle D. Lee,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,8650,001,Ian T. Applebaum,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,30079,002,Ian T. Applebaum,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,30079,002,Thanh P. Nguyen,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,43736,004,Tamer Aldwairi,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,43736,004,Bowen Xu,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,50462,005,Tamer Aldwairi,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,50462,005,Tangrui Li,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,57482,801,Amit Khare,Japan
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,59547,802,Amit Khare,Japan
+202636,2026 Fall,CIS,4419,CIS4419,Securing the Internet of Things,50468,001,Chiu C. Tan,Main
+202636,2026 Fall,CIS,4517,CIS4517,Data-Intensive and Cloud Computing,54100,001,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,4517,CIS4517,Data-Intensive and Cloud Computing,54100,001,Bowen Xu,Main
+202636,2026 Fall,CIS,4526,CIS4526,Foundations of Machine Learning,31752,001,Zhuoan Zhou,Main
+202636,2026 Fall,CIS,4526,CIS4526,Foundations of Machine Learning,31752,001,Alex Pang,Main
+202636,2026 Fall,CIS,4526,CIS4526,Foundations of Machine Learning,57483,801,Mau Hernandes,Japan
+202636,2026 Fall,CIS,4626,CIS4626,Introduction to Deep Learning and Large Language Models,59569,001,Alex Pang,Main
+202636,2026 Fall,CIS,4696,CIS4696,Ethical Hacking and Intrusion Forensics,58761,001,Sonny J. Chang,Main
+202636,2026 Fall,CIS,4696,CIS4696,Ethical Hacking and Intrusion Forensics,58762,002,Derek Fisher,Main
+202636,2026 Fall,CIS,5002,CIS5002,Database Design &amp; Programming,41457,701,Nancy Polychronopoulou,Main
+202636,2026 Fall,CIS,5002,CIS5002,Database Design &amp; Programming,41457,701,Shelly Gupta,Main
+202636,2026 Fall,CIS,5011,CIS5011,Programming and Data Structure,22396,001,Anthony Hughes,Main
+202636,2026 Fall,CIS,5012,CIS5012,System Software and Operating Systems,58760,001,Tamer Aldwairi,Main
+202636,2026 Fall,CIS,5015,CIS5015,Scripting for Sciences and Business,44294,001,Justin Y. Shi,Main
+202636,2026 Fall,CIS,5016,CIS5016,Data Structures and Objects,41222,701,Andrew B. Rosen,Main
+202636,2026 Fall,CIS,5105,CIS5105,IT Process Management,9474,001,Vana Khurana,Main
+202636,2026 Fall,CIS,5221,CIS5221,Introduction to Mobile Application Development,55379,701,Karl Morris,Main
+202636,2026 Fall,CIS,5304,CIS5304,Network Technologies,53422,701,Sanchari Biswas,Main
+202636,2026 Fall,CIS,5307,CIS5307,Software Security,59557,001,Derek Fisher,Main
+202636,2026 Fall,CIS,5307,CIS5307,Software Security,59558,701,Derek Fisher,Main
+202636,2026 Fall,CIS,5405,CIS5405,Introduction to Digital Forensics,46952,701,Shuvra Chakraborty,Main
+202636,2026 Fall,CIS,5413,CIS5413,Introduction to Privacy and Security for Internet-of-Things,55121,001,Chiu C. Tan,Main
+202636,2026 Fall,CIS,5511,CIS5511,Programming Techniques,22505,001,Pei Wang,Main
+202636,2026 Fall,CIS,5512,CIS5512,Operating Systems,22504,001,Justin Y. Shi,Main
+202636,2026 Fall,CIS,5517,CIS5517,Data-Intensive and Cloud Computing,54101,001,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,5525,CIS5525,Deep Learning,53396,001,Hongchang Gao,Main
+202636,2026 Fall,CIS,5526,CIS5526,Machine Learning,22508,001,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,5526,CIS5526,Machine Learning,22508,001,Vahid Mahzoon,Main
+202636,2026 Fall,CIS,5590,CIS5590,Topics in Computer Science,46955,001,Sian Jin,Main
+202636,2026 Fall,CIS,5590,CIS5590,Topics in Computer Science,50551,002,Stephen MacNeil,Main
+202636,2026 Fall,CIS,5590,CIS5590,Vision-Language Models,60045,701,Longin J. Latecki,Main
+202636,2026 Fall,CIS,5603,CIS5603,Artificial Intelligence,53397,001,Pei Wang,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2296,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2297,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2344,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2345,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2346,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2347,007,Xubin He,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2348,008,Krishna Kant,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2349,009,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2350,010,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2351,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2390,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,21939,013,Sian Jin,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,21940,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,21941,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,21942,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,24627,017,Anduo Wang,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,41244,018,Pei Wang,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,41251,019,Yan Wang,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,42093,020,Yu Wang,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,42502,021,Jie Wu,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,42505,024,Mary G. Giraldo,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42103,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42122,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42509,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42510,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42511,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42512,007,Xubin He,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42513,008,Krishna Kant,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42514,009,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42515,010,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42516,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42517,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42518,013,Sian Jin,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42519,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42520,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42521,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42522,017,Anduo Wang,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42523,018,Pei Wang,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42524,019,Yan Wang,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42525,020,Yu Wang,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42526,021,Jie Wu,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2352,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2353,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2354,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2355,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2356,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2357,007,Xubin He,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2358,008,Krishna Kant,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2359,009,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,41254,010,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,41255,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42582,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42583,013,Sian Jin,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42584,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42585,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42586,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42587,017,Anduo Wang,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42588,018,Pei Wang,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42589,019,Yan Wang,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42590,020,Yu Wang,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42591,021,Jie Wu,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,2362,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,2363,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,2364,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,2365,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,21189,006,Xubin He,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,21190,007,Krishna Kant,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,21191,008,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,21192,009,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,33084,010,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41271,011,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41278,012,Sian Jin,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41280,013,Richard Souvenir,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41281,014,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41284,015,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41286,016,Anduo Wang,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41288,017,Pei Wang,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41289,018,Yan Wang,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,42531,019,Yu Wang,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,42532,020,Jie Wu,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,42533,021,Hongchang Gao,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51616,001,Jody-Ann K. Forrester-Small,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51617,002,Jody-Ann K. Forrester-Small,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51618,003,Justin Y. Shi,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51624,004,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51625,005,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51627,006,Alex Pang,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51628,007,Hongchang Gao,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,2360,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,2361,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,22515,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41290,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41291,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41292,007,Xubin He,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41293,008,Krishna Kant,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41294,009,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41295,010,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41296,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41297,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41298,013,Sian Jin,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41300,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41302,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41304,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41305,017,Anduo Wang,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41306,018,Pei Wang,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41307,019,Yan Wang,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,42537,020,Yu Wang,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,42538,021,Jie Wu,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,49283,024,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,2367,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,2368,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7415,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7416,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7417,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7418,007,Xubin He,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,21193,008,Krishna Kant,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,21194,009,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,21195,010,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41309,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41310,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41311,013,Sian Jin,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41312,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41313,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41314,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41315,017,Anduo Wang,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41316,018,Pei Wang,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41317,019,Yan Wang,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,42596,020,Yu Wang,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,42597,021,Jie Wu,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,49285,024,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,2369,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41319,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,21779,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,21780,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,21781,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,24047,007,Xubin He,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,24049,008,Krishna Kant,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,24050,009,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,24481,010,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,24482,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,24483,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41320,013,Sian Jin,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41321,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41322,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41323,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41324,017,Anduo Wang,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41325,018,Pei Wang,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41326,019,Yan Wang,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,42602,020,Yu Wang,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,42603,021,Jie Wu,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,42604,022,Yan Wang,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,49275,023,Yu Wang,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,49287,024,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,49288,025,Stephen MacNeil,Main
+202636,2026 Fall,CIS,0822,CIS0822,Technological Horizons: Information Technology in the 21st Century,31560,002,Christopher Biehl,Main
+202636,2026 Fall,CIS,0822,CIS0822,Technological Horizons: Information Technology in the 21st Century,43609,003,Christopher Biehl,Main
+202636,2026 Fall,CIS,0835,CIS0835,Cyberspace &amp; Society,55453,551,Maria Bruccoleri,Rome
+202636,2026 Fall,CIS,0835,CIS0835,Cyberspace &amp; Society,6028,701,A.J. Harnak,Main
+202636,2026 Fall,CIS,0835,CIS0835,Cyberspace &amp; Society,52408,750,Hani Karam,Japan
+202636,2026 Fall,CIS,0835,CIS0835,Cyberspace &amp; Society,59581,801,Heba ABBADI,Japan Kyoto
+202636,2026 Fall,CIS,1001,CIS1001,Introduction to Academics in Computer Science,5313,001,Dominique Kliger,Main
+202636,2026 Fall,CIS,1001,CIS1001,Introduction to Academics in Computer Science,58968,750,Heba ABBADI,Japan
+202636,2026 Fall,CIS,1001,CIS1001,Introduction to Academics in Computer Science,56574,801,James Howes IV,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1001,CIS1001,Introduction to Academics in Computer Science,58628,802,Congqin Chen,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,26360,002,Andrew B. Rosen,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,26360,002,Negar Mohammadi Koushki,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,28567,004,Andrew B. Rosen,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,28567,004,Farnoush  Nilizadeh,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,46894,006,Andrew B. Rosen,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,46894,006,Yihan Zhang,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,42778,007,Andrew B. Rosen,Main
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,52438,801,Vasileios Tserolas,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,55354,802,Vasileios Tserolas,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,57477,803,Indra Priyadarsini,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1051,CIS1051,Introduction to Problem Solving and Programming in Python,58681,804,Kwanjira Kaewfak,Japan Kyoto
+202636,2026 Fall,CIS,1057,CIS1057,Computer Programming in C,52434,770,Hani Karam,Japan
+202636,2026 Fall,CIS,1057,CIS1057,Computer Programming in C,57478,801,James Howes IV,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1057,CIS1057,Computer Programming in C,58627,802,Kosuke Imamura,Japan Kyoto
+202636,2026 Fall,CIS,1057,CIS1057,Computer Programming in C,58673,803,James Howes IV,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,7274,001,John Fiore,Main
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,7274,001,Hirsa Kia,Main
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,16395,002,John Fiore,Main
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,16395,002,Yang Zhao,Main
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,43628,003,John Fiore,Main
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,43628,003,Zijie Tang,Main
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,52435,770,Hani Karam,Japan
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,53782,771,Hani Karam,Japan
+202636,2026 Fall,CIS,1068,CIS1068,Program Design and Abstraction,59575,802,Kwanjira Kaewfak,Japan Kyoto
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,43632,002,Alex Pang,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,43841,003,Richard Beigel,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,21412,004,Sheri Stahler,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,21412,004,Parsa Esmaeilkhani,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,28334,005,Edward T. Crotty,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,28334,005,Mathew Kuruvilla,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,29886,006,Sheri Stahler,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,29886,006,Mathew Kuruvilla,Main
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,52440,801,Vasileios Tserolas,Japan
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,55355,802,Vasileios Tserolas,Japan
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,57479,803,Mau Hernandes,Japan Tokyo Hillside Center
+202636,2026 Fall,CIS,1166,CIS1166,Mathematical Concepts in Computing I,59576,804,Kwanjira Kaewfak,Japan Kyoto
+202636,2026 Fall,CIS,2033,CIS2033,Computational Probability and Statistics,43638,001,Richard Beigel,Main
+202636,2026 Fall,CIS,2033,CIS2033,Computational Probability and Statistics,43639,002,Richard Beigel,Main
+202636,2026 Fall,CIS,2033,CIS2033,Computational Probability and Statistics,43640,003,Anduo Wang,Main
+202636,2026 Fall,CIS,2033,CIS2033,Computational Probability and Statistics,43641,004,Emily Thyrum,Main
+202636,2026 Fall,CIS,2033,CIS2033,Computational Probability and Statistics,52442,801,Johannes Middeke,Japan
+202636,2026 Fall,CIS,2033,CIS2033,Computational Probability and Statistics,57270,802,Joao Fonseca,Japan
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,24629,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,24630,003,Richard Beigel,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,38362,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,38363,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,38365,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41151,007,Xubin He,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41152,008,Krishna Kant,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41153,009,Longin J. Latecki,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41154,010,Stephen MacNeil,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41155,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41156,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41157,013,Sian Jin,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41158,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41159,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41160,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41161,017,Anduo Wang,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41162,018,Pei Wang,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,41163,019,Yan Wang,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,48990,020,Yu Wang,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,49020,021,Jie Wu,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,49021,022,Justin Y. Shi,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,49022,023,Dominic Letarte,Main
+202636,2026 Fall,CIS,2082,CIS2082,Independent Research I,49023,024,Edward T. Crotty,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,4550,001,Ola Ajaj,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,4550,001,Qi Chen,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,41342,002,Ola Ajaj,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,41342,002,Qi Chen,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,23416,003,Ola Ajaj,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,23416,003,Nasif Fahmid Prangon,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,54330,701,Justin Y. Shi,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,54330,701,Bo Jiang,Main
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,55356,801,Farid Nakhle,Japan
+202636,2026 Fall,CIS,2107,CIS2107,Computer Systems and Low-Level Programming,57480,802,Farid Nakhle,Japan
+202636,2026 Fall,CIS,2109,CIS2109,Database Management Systems,4787,001,Nancy Polychronopoulou,Main
+202636,2026 Fall,CIS,2109,CIS2109,Database Management Systems,4787,001,Faegheh Seifhashemi,Main
+202636,2026 Fall,CIS,2109,CIS2109,Database Management Systems,4788,002,Nancy Polychronopoulou,Main
+202636,2026 Fall,CIS,2109,CIS2109,Database Management Systems,4788,002,Faegheh Seifhashemi,Main
+202636,2026 Fall,CIS,2166,CIS2166,Mathematical Concepts in Computing II,21368,001,Emily Thyrum,Main
+202636,2026 Fall,CIS,2166,CIS2166,Mathematical Concepts in Computing II,21368,001,Sanobar Rustamova,Main
+202636,2026 Fall,CIS,2166,CIS2166,Mathematical Concepts in Computing II,31502,002,Emily Thyrum,Main
+202636,2026 Fall,CIS,2166,CIS2166,Mathematical Concepts in Computing II,31502,002,Sanobar Rustamova,Main
+202636,2026 Fall,CIS,2166,CIS2166,Mathematical Concepts in Computing II,59563,004,David Dobor,Main
+202636,2026 Fall,CIS,2166,CIS2166,Mathematical Concepts in Computing II,52439,801,Joao Fonseca,Japan
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,16416,003,Cindy Li,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,16416,003,Abdulrahman Alharbi,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,21440,004,Cindy Li,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,21440,004,Iman Qaiser,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,29893,005,David Dobor,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,29893,005,Iman Qaiser,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,31819,006,David Dobor,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,31819,006,Daniel Saranovic,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,59612,008,Christopher M. Pascucci,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,33356,701,Nan Wang,Main
+202636,2026 Fall,CIS,2168,CIS2168,Data Structures,33356,701,Daniel Yee,Main
+202636,2026 Fall,CIS,2229,CIS2229,"Architecture, Operating Systems and Networking",19178,001,Claudia Pine-Simon,Main
+202636,2026 Fall,CIS,2229,CIS2229,"Architecture, Operating Systems and Networking",25500,002,Claudia Pine-Simon,Main
+202636,2026 Fall,CIS,3100,CIS3100,Special Topics in CIS,57374,001,Carl Williams,Main
+202636,2026 Fall,CIS,3100,CIS3100,Special Topics in CIS,60044,002,Carl Williams,Main
+202636,2026 Fall,CIS,3100,CIS3100,Special Topics in CIS,57268,770,Hani Karam,Japan
+202636,2026 Fall,CIS,3203,CIS3203,Introduction to Artificial Intelligence,59564,001,Pei Wang,Main
+202636,2026 Fall,CIS,3203,CIS3203,Introduction to Artificial Intelligence,58966,801,,Japan
+202636,2026 Fall,CIS,3207,CIS3207,Introduction to Systems Programming and Operating Systems,4308,001,Gene Kwatny,Main
+202636,2026 Fall,CIS,3207,CIS3207,Introduction to Systems Programming and Operating Systems,24856,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,3207,CIS3207,Introduction to Systems Programming and Operating Systems,29894,003,Tamer Aldwairi,Main
+202636,2026 Fall,CIS,3207,CIS3207,Introduction to Systems Programming and Operating Systems,38749,004,Gene Kwatny,Main
+202636,2026 Fall,CIS,3207,CIS3207,Introduction to Systems Programming and Operating Systems,52443,801,Farid Nakhle,Japan
+202636,2026 Fall,CIS,3211,CIS3211,"Automata, Computability, and Languages",57373,001,Anthony Hughes,Main
+202636,2026 Fall,CIS,3217,CIS3217,Computer Architecture,55068,001,Krishna Kant,Main
+202636,2026 Fall,CIS,3223,CIS3223,Data Structures and Algorithms,23956,001,Anthony Hughes,Main
+202636,2026 Fall,CIS,3223,CIS3223,Data Structures and Algorithms,23956,001,Faezeh Rajabi Kouchi,Main
+202636,2026 Fall,CIS,3223,CIS3223,Data Structures and Algorithms,57269,801,Johannes Middeke,Japan
+202636,2026 Fall,CIS,3281,CIS3281,Cooperative Education Experience in Information Science &amp; Technology,1417,001,Gene Kwatny,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,39558,001,Shuvra Chakraborty,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,39561,003,Abhudaya Shrivastava,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,39561,003,Mounika R. Hospet,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,42614,004,Abhudaya Shrivastava,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,42614,004,Mounika R. Hospet,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,56178,005,Ian T. Applebaum,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,56178,005,Mohammad Siahkamari,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,59573,006,Mounika R. Hospet,Main
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,56604,801,,Japan
+202636,2026 Fall,CIS,3296,CIS3296,Software Design,58971,802,,Japan
+202636,2026 Fall,CIS,3308,CIS3308,Web Application Programming,38750,001,Sally Kyvernitis,Main
+202636,2026 Fall,CIS,3309,CIS3309,Component-Based Software Design,9465,001,Christopher M. Pascucci,Main
+202636,2026 Fall,CIS,3309,CIS3309,Component-Based Software Design,9465,001,Youyuan Liu,Main
+202636,2026 Fall,CIS,3329,CIS3329,Network Architectures,19198,001,Claudia Pine-Simon,Main
+202636,2026 Fall,CIS,3342,CIS3342,Server-Side Web Application Development,21452,001,Christopher M. Pascucci,Main
+202636,2026 Fall,CIS,3342,CIS3342,Server-Side Web Application Development,21452,001,Pramita Pandit,Main
+202636,2026 Fall,CIS,3344,CIS3344,Client-Side Scripting for the Web,30072,001,Sally Kyvernitis,Main
+202636,2026 Fall,CIS,3381,CIS3381,Cooperative Education Experience in Computer Science,6011,001,Gene Kwatny,Main
+202636,2026 Fall,CIS,3381,CIS3381,Cooperative Education Experience in Computer Science,54499,801,Hani Karam,Japan
+202636,2026 Fall,CIS,3441,CIS3441,Software Security,57372,001,Derek Fisher,Main
+202636,2026 Fall,CIS,3441,CIS3441,Software Security,46910,701,Derek Fisher,Main
+202636,2026 Fall,CIS,3515,CIS3515,Introduction to Mobile Application Development,27114,001,Karl Morris,Main
+202636,2026 Fall,CIS,3515,CIS3515,Introduction to Mobile Application Development,27114,001,Yi Qu,Main
+202636,2026 Fall,CIS,3515,CIS3515,Introduction to Mobile Application Development,27990,002,Karl Morris,Main
+202636,2026 Fall,CIS,3515,CIS3515,Introduction to Mobile Application Development,27990,002,Yi Qu,Main
+202636,2026 Fall,CIS,3603,CIS3603,User Experience Design,30086,001,Kyle Romain,Main
+202636,2026 Fall,CIS,3603,CIS3603,User Experience Design,48648,002,Ryan Burke,Main
+202636,2026 Fall,CIS,3603,CIS3603,User Experience Design,44099,003,Kyle Romain,Main
+202636,2026 Fall,CIS,3605,CIS3605,Introduction to Digital Forensics,27105,701,Shuvra Chakraborty,Main
+202636,2026 Fall,CIS,3605,CIS3605,Introduction to Digital Forensics,39753,702,Shuvra Chakraborty,Main
+202636,2026 Fall,CIS,3605,CIS3605,Introduction to Digital Forensics,59546,801,Farid Nakhle,Japan
+202636,2026 Fall,CIS,3755,CIS3755,Introduction to Information Visualization,59824,002,Ke Fan,Main
+202636,2026 Fall,CIS,3775,CIS3775,Information Technology Project Management,41212,001,Christopher R. Kane,Main
+202636,2026 Fall,CIS,3775,CIS3775,Information Technology Project Management,41212,001,Robert Spielberger,Main
+202636,2026 Fall,CIS,4105,CIS4105,Information Technology Process Management,24026,001,Vana Khurana,Main
+202636,2026 Fall,CIS,4105,CIS4105,Information Technology Process Management,24026,001,Weiyi Jin,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,1413,001,Justin Y. Shi,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,2110,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,2292,003,Richard Beigel,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,2294,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,2295,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42543,006,Xubin He,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42544,007,Krishna Kant,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42545,008,Longin J. Latecki,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42546,009,Stephen MacNeil,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42547,010,Zoran Obradovic,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42548,011,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42549,012,Sian Jin,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42550,013,John Fiore,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42551,014,Chiu C. Tan,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42553,015,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42554,016,Anduo Wang,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42555,017,Pei Wang,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42556,018,Yan Wang,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42557,019,Yu Wang,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42558,020,Jie Wu,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42559,021,Alex Pang,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42560,022,Dominic Letarte,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42561,023,Karl Morris,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,42562,024,Hongchang Gao,Main
+202636,2026 Fall,CIS,4282,CIS4282,Independent Study,49353,025,Christopher M. Pascucci,Main
+202636,2026 Fall,CIS,4296,CIS4296,Information Systems Analysis and Design,4434,001,Jeet Shah,Main
+202636,2026 Fall,CIS,4296,CIS4296,Information Systems Analysis and Design,33200,002,Tejas B. Patel,Main
+202636,2026 Fall,CIS,4330,CIS4330,Current Topics in Information Science &amp; Technology,38762,001,Carl Williams,Main
+202636,2026 Fall,CIS,4330,CIS4330,Current Topics in Information Science &amp; Technology,43732,002,Yan Wang,Main
+202636,2026 Fall,CIS,4330,CIS4330,Current Topics in Information Science &amp; Technology,56546,702,Ayodele K. Duyile,Main
+202636,2026 Fall,CIS,4331,CIS4331,Principles of Database Systems,55377,001,Cindy Li,Main
+202636,2026 Fall,CIS,4331,CIS4331,Principles of Database Systems,55377,001,Mohammad Siahkamari,Main
+202636,2026 Fall,CIS,4345,CIS4345,Introduction to Cloud Computing,55119,701,Sonny J. Chang,Main
+202636,2026 Fall,CIS,4360,CIS4360,Seminar on Topics in Computer Science,38764,001,Carl Williams,Main
+202636,2026 Fall,CIS,4360,CIS4360,Seminar on Topics in Computer Science,41973,002,Yan Wang,Main
+202636,2026 Fall,CIS,4378,CIS4378,Computer and Network Security,57375,001,Sanchari Biswas,Main
+202636,2026 Fall,CIS,4378,CIS4378,Computer and Network Security,57375,001,Zijie Tang,Main
+202636,2026 Fall,CIS,4396,CIS4396,Information Systems Implementation,19282,001,Sheila Bishop,Main
+202636,2026 Fall,CIS,4396,CIS4396,Information Systems Implementation,19282,001,Robert J. Zahorchak,Main
+202636,2026 Fall,CIS,4397,CIS4397,Independent Research in Computer Science,8702,001,John Fiore,Main
+202636,2026 Fall,CIS,4397,CIS4397,Independent Research in Computer Science,46534,002,John Fiore,Main
+202636,2026 Fall,CIS,4397,CIS4397,Independent Research in Computer Science,46535,003,John Fiore,Main
+202636,2026 Fall,CIS,4397,CIS4397,Independent Research in Computer Science,46536,004,John Fiore,Main
+202636,2026 Fall,CIS,4397,CIS4397,Independent Research in Computer Science,46640,005,John Fiore,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,8650,001,Kyle D. Lee,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,8650,001,Ian T. Applebaum,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,30079,002,Ian T. Applebaum,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,30079,002,Thanh P. Nguyen,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,43736,004,Tamer Aldwairi,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,43736,004,Bowen Xu,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,50462,005,Tamer Aldwairi,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,50462,005,Tangrui Li,Main
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,57482,801,Amit Khare,Japan
+202636,2026 Fall,CIS,4398,CIS4398,Projects in Computer Science,59547,802,Amit Khare,Japan
+202636,2026 Fall,CIS,4419,CIS4419,Securing the Internet of Things,50468,001,Chiu C. Tan,Main
+202636,2026 Fall,CIS,4517,CIS4517,Data-Intensive and Cloud Computing,54100,001,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,4517,CIS4517,Data-Intensive and Cloud Computing,54100,001,Bowen Xu,Main
+202636,2026 Fall,CIS,4526,CIS4526,Foundations of Machine Learning,31752,001,Zhuoan Zhou,Main
+202636,2026 Fall,CIS,4526,CIS4526,Foundations of Machine Learning,31752,001,Alex Pang,Main
+202636,2026 Fall,CIS,4526,CIS4526,Foundations of Machine Learning,57483,801,Mau Hernandes,Japan
+202636,2026 Fall,CIS,4626,CIS4626,Introduction to Deep Learning and Large Language Models,59569,001,Alex Pang,Main
+202636,2026 Fall,CIS,4696,CIS4696,Ethical Hacking and Intrusion Forensics,58761,001,Sonny J. Chang,Main
+202636,2026 Fall,CIS,4696,CIS4696,Ethical Hacking and Intrusion Forensics,58762,002,Derek Fisher,Main
+202636,2026 Fall,CIS,5002,CIS5002,Database Design &amp; Programming,41457,701,Nancy Polychronopoulou,Main
+202636,2026 Fall,CIS,5002,CIS5002,Database Design &amp; Programming,41457,701,Shelly Gupta,Main
+202636,2026 Fall,CIS,5011,CIS5011,Programming and Data Structure,22396,001,Anthony Hughes,Main
+202636,2026 Fall,CIS,5012,CIS5012,System Software and Operating Systems,58760,001,Tamer Aldwairi,Main
+202636,2026 Fall,CIS,5015,CIS5015,Scripting for Sciences and Business,44294,001,Justin Y. Shi,Main
+202636,2026 Fall,CIS,5016,CIS5016,Data Structures and Objects,41222,701,Andrew B. Rosen,Main
+202636,2026 Fall,CIS,5105,CIS5105,IT Process Management,9474,001,Vana Khurana,Main
+202636,2026 Fall,CIS,5221,CIS5221,Introduction to Mobile Application Development,55379,701,Karl Morris,Main
+202636,2026 Fall,CIS,5304,CIS5304,Network Technologies,53422,701,Sanchari Biswas,Main
+202636,2026 Fall,CIS,5307,CIS5307,Software Security,59557,001,Derek Fisher,Main
+202636,2026 Fall,CIS,5307,CIS5307,Software Security,59558,701,Derek Fisher,Main
+202636,2026 Fall,CIS,5405,CIS5405,Introduction to Digital Forensics,46952,701,Shuvra Chakraborty,Main
+202636,2026 Fall,CIS,5413,CIS5413,Introduction to Privacy and Security for Internet-of-Things,55121,001,Chiu C. Tan,Main
+202636,2026 Fall,CIS,5511,CIS5511,Programming Techniques,22505,001,Pei Wang,Main
+202636,2026 Fall,CIS,5512,CIS5512,Operating Systems,22504,001,Justin Y. Shi,Main
+202636,2026 Fall,CIS,5517,CIS5517,Data-Intensive and Cloud Computing,54101,001,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,5525,CIS5525,Deep Learning,53396,001,Hongchang Gao,Main
+202636,2026 Fall,CIS,5526,CIS5526,Machine Learning,22508,001,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,5526,CIS5526,Machine Learning,22508,001,Vahid Mahzoon,Main
+202636,2026 Fall,CIS,5590,CIS5590,Topics in Computer Science,46955,001,Sian Jin,Main
+202636,2026 Fall,CIS,5590,CIS5590,Topics in Computer Science,50551,002,Stephen MacNeil,Main
+202636,2026 Fall,CIS,5590,CIS5590,Vision-Language Models,60045,701,Longin J. Latecki,Main
+202636,2026 Fall,CIS,5603,CIS5603,Artificial Intelligence,53397,001,Pei Wang,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2296,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2297,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2344,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2345,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2346,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2347,007,Xubin He,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2348,008,Krishna Kant,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2349,009,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2350,010,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2351,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,2390,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,21939,013,Sian Jin,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,21940,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,21941,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,21942,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,24627,017,Anduo Wang,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,41244,018,Pei Wang,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,41251,019,Yan Wang,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,42093,020,Yu Wang,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,42502,021,Jie Wu,Main
+202636,2026 Fall,CIS,9182,CIS9182,Independent Study,42505,024,Mary G. Giraldo,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42103,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42122,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42509,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42510,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42511,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42512,007,Xubin He,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42513,008,Krishna Kant,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42514,009,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42515,010,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42516,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42517,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42518,013,Sian Jin,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42519,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42520,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42521,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42522,017,Anduo Wang,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42523,018,Pei Wang,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42524,019,Yan Wang,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42525,020,Yu Wang,Main
+202636,2026 Fall,CIS,9282,CIS9282,Independent Study,42526,021,Jie Wu,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2352,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2353,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2354,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2355,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2356,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2357,007,Xubin He,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2358,008,Krishna Kant,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,2359,009,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,41254,010,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,41255,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42582,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42583,013,Sian Jin,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42584,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42585,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42586,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42587,017,Anduo Wang,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42588,018,Pei Wang,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42589,019,Yan Wang,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42590,020,Yu Wang,Main
+202636,2026 Fall,CIS,9991,CIS9991,Master&#39;s Research Projects,42591,021,Jie Wu,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,2362,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,2363,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,2364,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,2365,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,21189,006,Xubin He,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,21190,007,Krishna Kant,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,21191,008,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,21192,009,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,33084,010,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41271,011,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41278,012,Sian Jin,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41280,013,Richard Souvenir,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41281,014,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41284,015,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41286,016,Anduo Wang,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41288,017,Pei Wang,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,41289,018,Yan Wang,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,42531,019,Yu Wang,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,42532,020,Jie Wu,Main
+202636,2026 Fall,CIS,9994,CIS9994,Preliminary Examination Preparation,42533,021,Hongchang Gao,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51616,001,Jody-Ann K. Forrester-Small,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51617,002,Jody-Ann K. Forrester-Small,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51618,003,Justin Y. Shi,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51624,004,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51625,005,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51627,006,Alex Pang,Main
+202636,2026 Fall,CIS,9995,CIS9995,Capstone Project,51628,007,Hongchang Gao,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,2360,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,2361,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,22515,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41290,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41291,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41292,007,Xubin He,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41293,008,Krishna Kant,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41294,009,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41295,010,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41296,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41297,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41298,013,Sian Jin,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41300,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41302,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41304,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41305,017,Anduo Wang,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41306,018,Pei Wang,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,41307,019,Yan Wang,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,42537,020,Yu Wang,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,42538,021,Jie Wu,Main
+202636,2026 Fall,CIS,9996,CIS9996,Master&#39;s Thesis Research,49283,024,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,2367,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,2368,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7415,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7416,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7417,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,7418,007,Xubin He,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,21193,008,Krishna Kant,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,21194,009,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,21195,010,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41309,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41310,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41311,013,Sian Jin,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41312,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41313,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41314,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41315,017,Anduo Wang,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41316,018,Pei Wang,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,41317,019,Yan Wang,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,42596,020,Yu Wang,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,42597,021,Jie Wu,Main
+202636,2026 Fall,CIS,9998,CIS9998,Pre-Dissertation Research / Elevation to Candidacy,49285,024,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,2369,002,Gene Kwatny,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41319,003,Richard Beigel,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,21779,004,Yuzhou Chen,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,21780,005,Eduard C. Dragut,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,21781,006,Hongchang Gao,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,24047,007,Xubin He,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,24049,008,Krishna Kant,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,24050,009,Longin J. Latecki,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,24481,010,Stephen MacNeil,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,24482,011,Zoran Obradovic,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,24483,012,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41320,013,Sian Jin,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41321,014,Richard Souvenir,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41322,015,Chiu C. Tan,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41323,016,Slobodan Vucetic,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41324,017,Anduo Wang,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41325,018,Pei Wang,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,41326,019,Yan Wang,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,42602,020,Yu Wang,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,42603,021,Jie Wu,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,42604,022,Yan Wang,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,49275,023,Yu Wang,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,49287,024,Xinghua Mindy Shi,Main
+202636,2026 Fall,CIS,9999,CIS9999,Dissertation Research,49288,025,Stephen MacNeil,Main
